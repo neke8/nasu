@@ -28,7 +28,7 @@ export const navData = {
       ]
     }
   ],
-  cta: { label: 'Book a strategy session', href: '#contact' }
+  cta: { label: 'Book a strategy session', href: '/enquiry' }
 };
 
 export const heroImages = [

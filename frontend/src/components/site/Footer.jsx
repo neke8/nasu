@@ -16,7 +16,7 @@ const Footer = () => {
               scroll-stopping content, we offer end-to-end influencer marketing services UK brands
               trust.
             </p>
-            <a href="#contact" className="btn-base btn-primary mt-6">
+            <a href="/enquiry" className="btn-base btn-primary mt-6">
               Book a free strategy session
             </a>
           </div>
