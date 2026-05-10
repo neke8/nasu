@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import axios from 'axios';
-import { ArrowRight, ArrowLeft, Phone, Mail, Check, Loader2 } from 'lucide-react';
+import { ArrowRight, ArrowLeft, Phone, Mail, MapPin, Check, Loader2 } from 'lucide-react';
 import Navbar from '../components/site/Navbar';
 import Footer from '../components/site/Footer';
 import LogoWatermark from '../components/site/LogoWatermark';
@@ -185,6 +185,12 @@ const Contact = () => {
                   <Mail className="h-5 w-5" />
                   info@nasugroup.com
                 </a>
+                <div className="flex items-start gap-3 px-6 py-4 rounded-2xl border-2 border-[#2EF5FF] text-[#2EF5FF]">
+                  <MapPin className="h-5 w-5 mt-0.5 shrink-0" />
+                  <span className="font-display uppercase tracking-wide text-lg md:text-xl leading-snug">
+                    128 City Road, London, United Kingdom, EC1V 2NX
+                  </span>
+                </div>
               </div>
             </div>
 

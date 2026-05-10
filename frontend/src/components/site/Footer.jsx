@@ -32,6 +32,9 @@ const Footer = () => {
               scroll-stopping content, we offer end-to-end influencer marketing services UK brands
               trust.
             </p>
+            <p className="mt-4 max-w-md text-[#12367F]/75">
+              128 City Road, London, United Kingdom, EC1V 2NX
+            </p>
             <a href="/contact" className="btn-base btn-primary mt-6">
               Book a free strategy session
             </a>

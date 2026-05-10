@@ -3,7 +3,6 @@ from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
-from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
 from pathlib import Path
@@ -23,8 +22,20 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
+try:
+    from motor.motor_asyncio import AsyncIOMotorClient
+    MOTOR_IMPORT_ERROR = None
+except Exception as exc:
+    AsyncIOMotorClient = None
+    MOTOR_IMPORT_ERROR = exc
+
 
 def _get_database():
+    if AsyncIOMotorClient is None:
+        logger.warning("MongoDB driver is unavailable. API write/read routes will return 503 until the motor dependency imports correctly.")
+        if MOTOR_IMPORT_ERROR is not None:
+            logger.warning("Motor import error: %s", MOTOR_IMPORT_ERROR)
+        return None, None
     mongo_url = os.environ.get("MONGO_URL")
     db_name = os.environ.get("DB_NAME")
     if not mongo_url or not db_name:
@@ -163,6 +174,7 @@ async def healthcheck():
     return {
         "status": "ok",
         "frontend_built": FRONTEND_BUILD_DIR.exists(),
+        "database_driver_available": AsyncIOMotorClient is not None,
         "database_configured": db is not None,
     }
 
