@@ -6,6 +6,8 @@ import Services from './pages/Services';
 import About from './pages/About';
 import Offerings from './pages/Offerings';
 import BlogIndex from './pages/BlogIndex';
+import LegalPage from './pages/LegalPage';
+import { privacyPolicy, termsOfService } from './data/legal';
 
 function App() {
   return (
@@ -25,6 +27,13 @@ function App() {
           <Route path="/blog" element={<BlogIndex />} />
           <Route path="/agency/blog" element={<BlogIndex />} />
           <Route path="/management/blog" element={<BlogIndex />} />
+          <Route path="/privacy-policy" element={<LegalPage doc={privacyPolicy} />} />
+          <Route path="/agency/privacy-policy" element={<LegalPage doc={privacyPolicy} />} />
+          <Route path="/management/privacy-policy" element={<LegalPage doc={privacyPolicy} />} />
+          <Route path="/terms-conditions" element={<LegalPage doc={termsOfService} />} />
+          <Route path="/terms" element={<LegalPage doc={termsOfService} />} />
+          <Route path="/agency/terms-conditions" element={<LegalPage doc={termsOfService} />} />
+          <Route path="/management/terms-conditions" element={<LegalPage doc={termsOfService} />} />
           <Route path="/enquiry" element={<Contact />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>

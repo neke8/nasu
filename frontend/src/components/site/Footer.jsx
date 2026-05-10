@@ -44,9 +44,9 @@ const Footer = () => {
         <div className="mt-14 pt-8 border-t border-[#374837]/15 flex flex-col md:flex-row gap-6 items-start md:items-center justify-between text-sm">
           <p className="text-[#374837]/70">© 2026 Connect Agency. All rights reserved.</p>
           <div className="flex flex-wrap gap-6 text-[#374837]/80">
-            <a href="#" className="hover:text-[#374837]">Terms & Conditions</a>
-            <a href="#" className="hover:text-[#374837]">Privacy Policy</a>
-            <a href="#" className="hover:text-[#374837]">Cookie Policy</a>
+            <a href="/terms-conditions" className="hover:text-[#374837]">Terms & Conditions</a>
+            <a href="/privacy-policy" className="hover:text-[#374837]">Privacy Policy</a>
+            <a href="/privacy-policy" className="hover:text-[#374837]">Cookie Policy</a>
           </div>
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
