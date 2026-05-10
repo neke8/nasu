@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { navData } from '../../data/mock';
+import Logo from './Logo';
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -21,13 +22,8 @@ const Navbar = () => {
       }`}
     >
       <div className="container-x flex items-center justify-between px-6 py-4 md:py-5">
-        <a href="#top" className="flex items-center gap-2 group">
-          <span
-            className="font-display text-3xl md:text-4xl tracking-tight"
-            style={{ color: '#12367F' }}
-          >
-            CONNECT<span style={{ color: '#12367F' }}>.</span>
-          </span>
+        <a href="#top" className="flex items-center group">
+          <Logo size={32} />
         </a>
 
         {/* Desktop nav */}
