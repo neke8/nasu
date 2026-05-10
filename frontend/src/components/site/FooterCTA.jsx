@@ -1,0 +1,38 @@
+import React from 'react';
+import { ArrowUpRight } from 'lucide-react';
+
+const FooterCTA = () => {
+  return (
+    <section id="contact" className="section relative overflow-hidden" style={{ background: '#374837', color: '#FFFFFF' }}>
+      <div className="absolute inset-0 pointer-events-none opacity-[0.06]" style={{
+        backgroundImage: 'radial-gradient(#DEFC6B 1px, transparent 1px)', backgroundSize: '22px 22px'
+      }} />
+      <div className="container-x relative">
+        <div className="flex items-center gap-3 mb-6">
+          <span className="h-2 w-2 rounded-full" style={{ background: '#DEFC6B' }} />
+          <span className="text-xs md:text-sm uppercase tracking-[0.25em] font-medium text-white/70">
+            Serving social-first success
+          </span>
+        </div>
+        <h2 className="font-display uppercase text-balance max-w-5xl" style={{ fontSize: 'clamp(2.5rem, 8vw, 9rem)', lineHeight: 0.9 }}>
+          Ready to <span style={{ color: '#DEFC6B' }}>connect?</span>
+        </h2>
+        <p className="mt-6 max-w-2xl text-white/80 text-base md:text-lg leading-relaxed">
+          From managing talent and crafting game-changing creator strategies to producing
+          scroll-stopping content, we offer end-to-end influencer marketing services UK brands
+          trust. Book a free strategy session to unlock the full potential of your next campaign.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a href="#" className="btn-base btn-accent">
+            Book a free strategy session <ArrowUpRight className="h-4 w-4" />
+          </a>
+          <a href="#services" className="btn-base btn-outline-light">
+            Explore our services <ArrowUpRight className="h-4 w-4" />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default FooterCTA;
