@@ -7,6 +7,7 @@ export const navData = {
       label: 'Connect Management',
       items: [
         { label: 'About', href: '/about' },
+        { label: 'What We Offer', href: '/what-we-offer' },
         { label: 'Talent', href: '#' },
         { label: 'Roster', href: '#' },
         { label: 'Sign Up', href: '#' }
@@ -258,7 +259,40 @@ export const footerLinks = {
   social: ['Instagram', 'TikTok', 'YouTube', 'LinkedIn']
 };
 
-// About / Team data
+export const offerings = [
+  {
+    title: 'End-to-end campaign management',
+    image: 'https://images.unsplash.com/photo-1531058020387-3be344556be6?w=1200&q=80',
+    body: [
+      'Traditional marketing is old news.',
+      'The action is on social. We turn creative briefs into high-impact campaigns. Connect is built to manage the whole process \u2014 from bespoke strategies to hands-on execution.',
+      'This is the place for real influence. Where your brand gets a voice to build a community and pull maximum ROI from social. There\u2019s a reason the world\u2019s biggest brands and agencies choose us. See it for yourself.'
+    ],
+    cta: { label: 'View Our Work', href: '/#work' }
+  },
+  {
+    title: '360\u00b0 Talent Management',
+    image: 'https://images.unsplash.com/photo-1496440737103-cd596325d314?w=1200&q=80',
+    body: [
+      'Do what you love, full-time.',
+      'We make it happen through dedicated support for every creator on our roster. That includes day-to-day management, access to brands, content strategy, financial advice, mental health support, and strategic career progression. Plus, the doors to our free London-based studio are always open to you.',
+      'We also relieve the admin pressures that have you backed into a corner. You\u2019re free to create content. We\u2019ll keep shit running in the background.'
+    ],
+    cta: { label: 'View Our Talent', href: '#' }
+  },
+  {
+    title: 'Connecting brands with social-first creators',
+    image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1200&q=80',
+    body: [
+      'The wrong partnerships can kill even the greatest brands. Authentic connections are where it\u2019s at. We exclusively manage 150+ social-first creators, with a roster spanning fashion, beauty, comedy, lifestyle, family, sports, travel and more.',
+      'We merge the world\u2019s biggest brands and agencies with top, trusted creators in your niche. Trust is your best sales tool, so let\u2019s lean into that.',
+      'Every brand and creator gets access to a full team of managers. Expect fast reactions and a getting-shit-done attitude. The social landscape doesn\u2019t sit still and neither do we.'
+    ],
+    cta: { label: 'Enquire Now', href: '/enquiry' }
+  }
+];
+
+
 export const aboutHeroImages = [
   'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80',
   'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=600&q=80',
