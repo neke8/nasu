@@ -26,7 +26,7 @@ const BlogHero = () => (
       >
         The latest industry insights
         <br />
-        and deep dives from Connect
+        and deep dives from Nasu Group
       </h1>
     </div>
   </section>

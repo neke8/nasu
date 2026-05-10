@@ -21,7 +21,7 @@ const IntroSection = () => {
         <div className="lg:col-span-6 lg:pt-4 space-y-5 text-[#12367F]/85 text-base md:text-lg leading-relaxed">
           <p>
             You can’t guess your way to the top of the social ladder. That’s why we created
-            Connect Agency, a leading influencer marketing agency in London. From{' '}
+            Nasu Agency, a leading influencer marketing agency in London. From{' '}
             <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#12367F]">managing talent</a>{' '}
             and crafting game-changing creator strategies to producing scroll-stopping content,
             we’ve got every angle covered.

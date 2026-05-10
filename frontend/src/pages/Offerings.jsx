@@ -74,7 +74,7 @@ const OfferingsIntro = () => (
       >
         No one does creator marketing
         <br />
-        like Connect Management does
+        like Nasu Management does
       </h2>
     </div>
   </section>

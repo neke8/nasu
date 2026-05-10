@@ -61,7 +61,7 @@ const AboutHero = () => (
 const LifeAtConnect = () => (
   <section className="section" style={{ background: '#FFFFFF' }}>
     <div className="container-x">
-      <Pill>Life at Connect</Pill>
+      <Pill>Life at Nasu Group</Pill>
       <div className="mt-8 grid lg:grid-cols-12 gap-10 lg:gap-16">
         <div className="lg:col-span-7">
           <h2

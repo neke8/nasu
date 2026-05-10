@@ -17,7 +17,7 @@ const Blog = () => {
             <h2 className="font-display uppercase text-[#12367F] text-balance max-w-3xl" style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}>
               The latest industry insights{' '}
               <span style={{ background: '#2EF5FF' }} className="px-2 rounded-md">and deep dives</span>{' '}
-              from Connect
+              from Nasu Group
             </h2>
           </div>
           <a href="/blog" className="btn-base btn-outline-dark self-start md:self-end">

@@ -23,8 +23,8 @@ const Footer = () => {
                   fill="currentColor"
                 />
               </svg>
-              <p className="font-display uppercase text-5xl md:text-7xl leading-none" style={{ color: '#12367F' }}>
-                Connect.
+              <p className="font-display uppercase text-4xl md:text-6xl leading-none whitespace-nowrap" style={{ color: '#12367F' }}>
+                Nasu Group
               </p>
             </div>
             <p className="mt-6 max-w-md text-[#12367F]/75">
@@ -41,7 +41,7 @@ const Footer = () => {
             {Object.entries(footerLinks).map(([key, items]) => (
               <div key={key}>
                 <p className="font-semibold uppercase tracking-wider text-xs text-[#12367F]/60 mb-4">
-                  {key === 'management' ? 'Connect Management' : key === 'agency' ? 'Connect Agency' : key === 'academy' ? 'Connect Academy' : key === 'explore' ? 'Explore' : 'Follow us'}
+                  {key === 'management' ? 'Nasu Management' : key === 'agency' ? 'Nasu Agency' : key === 'academy' ? 'Nasu Academy' : key === 'explore' ? 'Explore' : 'Follow us'}
                 </p>
                 <ul className="space-y-3">
                   {items.map((i) => (
@@ -58,7 +58,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-14 pt-8 border-t border-[#12367F]/15 flex flex-col md:flex-row gap-6 items-start md:items-center justify-between text-sm">
-          <p className="text-[#12367F]/70">© 2026 Connect Agency. All rights reserved.</p>
+          <p className="text-[#12367F]/70">© 2026 Nasu Group. All rights reserved.</p>
           <div className="flex flex-wrap gap-6 text-[#12367F]/80">
             <a href="/terms-conditions" className="hover:text-[#12367F]">Terms & Conditions</a>
             <a href="/privacy-policy" className="hover:text-[#12367F]">Privacy Policy</a>

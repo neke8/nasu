@@ -50,7 +50,7 @@ const ServicesHero = () => (
           <p>
             That expertise extends beyond managed talent. Through{' '}
             <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#2EF5FF]">
-              Connect Academy
+              Nasu Academy
             </a>
             , we support and scale high-potential micro-creators, giving brands access to authentic
             voices alongside established talent. No middlemen. No fuss. Just the data, agility, and

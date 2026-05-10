@@ -1,10 +1,10 @@
-// Mock data for Connect Agency clone
+// Mock data for Nasu Agency clone
 
 export const navData = {
-  brand: 'Connect',
+  brand: 'Nasu Group',
   groups: [
     {
-      label: 'Connect Management',
+      label: 'Nasu Management',
       items: [
         { label: 'About', href: '/about' },
         { label: 'What We Offer', href: '/what-we-offer' },
@@ -14,7 +14,7 @@ export const navData = {
       ]
     },
     {
-      label: 'Connect Agency',
+      label: 'Nasu Agency',
       items: [
         { label: 'Services', href: '/agency/services' },
         { label: 'Our Work', href: '/#work' },
@@ -23,7 +23,7 @@ export const navData = {
       ]
     },
     {
-      label: 'Connect Academy',
+      label: 'Nasu Academy',
       items: [
         { label: 'Courses', href: '#' },
         { label: 'Mentorship', href: '#' }
@@ -42,17 +42,17 @@ export const heroImages = [
 ];
 
 export const brandLogos = [
-  { name: 'Birds Eye', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20037/BIRDSEYE-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Suntory', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20040/SUNTORY-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'THR Ring', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/54126/THR-RING-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Co-op', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20049/COOP-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Live Nation', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20039/LIVE-NATION-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'GoPuff', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20038/GOPUFF-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Aldi', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20046/ALDI-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Riyadh Season', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/51834/RIYADH-SEASON-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Nohrlund', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20052/NOHRLUND-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: '2K Games', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20036/2K-GAMES-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'GEA', src: 'https://connectmgt.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/51833/GEA-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' }
+  { name: 'Birds Eye', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20037/BIRDSEYE-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'Suntory', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20040/SUNTORY-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'THR Ring', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/54126/THR-RING-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'Co-op', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20049/COOP-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'Live Nation', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20039/LIVE-NATION-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'GoPuff', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20038/GOPUFF-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'Aldi', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20046/ALDI-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'Riyadh Season', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/51834/RIYADH-SEASON-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'Nohrlund', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20052/NOHRLUND-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: '2K Games', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20036/2K-GAMES-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
+  { name: 'GEA', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/51833/GEA-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' }
 ];
 
 export const services = [
@@ -62,7 +62,7 @@ export const services = [
     image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80',
     body: 'Capitalise on the power of authentic human connections. People are more likely to buy when they hear from the creators they already trust and follow. We deliver end-to-end management of social-first marketing using exclusive data from globally recognised creators \u2014 generating brand awareness, conversions and even advocacy.',
     detail: [
-      'Capture attention in a loud space through full-funnel social strategies, powered by creators. Whatever your goal \u2014 from brand awareness to revenue growth \u2014 Connect is the all-in-one social powerhouse to get you there. We launch campaigns with some of the world\u2019s most influential creators.',
+      'Capture attention in a loud space through full-funnel social strategies, powered by creators. Whatever your goal \u2014 from brand awareness to revenue growth \u2014 Nasu Group is the all-in-one social powerhouse to get you there. We launch campaigns with some of the world\u2019s most influential creators.',
       'This gives us real-time learnings to shape our strategies, avoid inflated fees, and keep your brand ahead of the competition. From one-off launches to long-term retainers, creators are your in-way to culture, helping you build authentic, lasting connections with your audience.'
     ]
   },
@@ -82,7 +82,7 @@ export const services = [
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80',
     body: 'Capitalise on high-performance social content. We amplify your creator campaigns using paid spend to build awareness and drive action. Your content has never worked so hard. And your ROI has never looked so good.',
     detail: [
-      'Stop throwing money at paid media that doesn\u2019t perform. Get in on the secret everyone else seems to know: Paid media is game-changing. At Connect, we manage your budget to amplify high-performing content.',
+      'Stop throwing money at paid media that doesn\u2019t perform. Get in on the secret everyone else seems to know: Paid media is game-changing. At Nasu Group, we manage your budget to amplify high-performing content.',
       'That starts with a fractional budget to test bidding strategies, content and targeting for a pulse check before ramping things up. It ends with hitting your goals, whether that be awareness or conversions.'
     ]
   },
@@ -103,7 +103,7 @@ export const services = [
     body: 'From HIFI YouTube clips to snappy LOFI TikToks, get platform-specific social content that keeps you top-of-mind for your audience. From ideation to production and post-production, we cover all bases, with the consistency you need to grow your brand.',
     detail: [
       'Creating high-quality content that resonates isn\u2019t as simple as it sounds. Ideas can fall flat without the right talent, time and equipment. But we\u2019ve found the winning formula, so leave it to us. We usually focus on long-form YouTube videos that we can cut down into platform-specific clips that perform.',
-      'Partner with Connect for content that keeps up with the speed of social. Let your competitors wonder why you\u2019re the brand everyone\u2019s talking about.'
+      'Partner with Nasu Group for content that keeps up with the speed of social. Let your competitors wonder why you\u2019re the brand everyone\u2019s talking about.'
     ]
   }
 ];
@@ -347,7 +347,7 @@ export const offerings = [
     image: 'https://images.unsplash.com/photo-1531058020387-3be344556be6?w=1200&q=80',
     body: [
       'Traditional marketing is old news.',
-      'The action is on social. We turn creative briefs into high-impact campaigns. Connect is built to manage the whole process \u2014 from bespoke strategies to hands-on execution.',
+      'The action is on social. We turn creative briefs into high-impact campaigns. Nasu Group is built to manage the whole process \u2014 from bespoke strategies to hands-on execution.',
       'This is the place for real influence. Where your brand gets a voice to build a community and pull maximum ROI from social. There\u2019s a reason the world\u2019s biggest brands and agencies choose us. See it for yourself.'
     ],
     cta: { label: 'View Our Work', href: '/#work' }
@@ -423,7 +423,7 @@ export const whatWeDo = [
     image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80',
     body: [
       'Forget what you know about marketing. Today, brands grow at the core of creator culture and we\u2019re exploiting that. In a big way.',
-      'At Connect, we craft game-changing, social-first strategies and scroll-stopping content. We began as a talent agency, so we\u2019ve got unmatched insights into what works \u2014 to shape our strategies and keep your brands ahead of the curve.',
+      'At Nasu Group, we craft game-changing, social-first strategies and scroll-stopping content. We began as a talent agency, so we\u2019ve got unmatched insights into what works \u2014 to shape our strategies and keep your brands ahead of the curve.',
       'With a diverse roster of talent \u2014 from athletes to comedians and beyond \u2014 we\u2019ve got a creator for almost every brief. So, whatever your goals, we\u2019ve got every angle covered. Just call us your all-in-one social powerhouse.'
     ],
     cta: { label: 'View our work', href: '/#work' }

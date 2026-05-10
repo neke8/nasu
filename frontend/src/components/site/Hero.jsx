@@ -10,7 +10,7 @@ const Hero = () => {
         <div className="flex items-center gap-3 mb-6">
           <span className="h-2 w-2 rounded-full" style={{ background: '#2EF5FF' }} />
           <span className="text-xs md:text-sm uppercase tracking-[0.2em] font-medium text-[#12367F]/70">
-            Connect Agency
+            Nasu Agency
           </span>
         </div>
 

@@ -177,11 +177,11 @@ const Contact = () => {
                   +44 208 103 9952
                 </a>
                 <a
-                  href="mailto:info@connectmgt.com"
+                  href="mailto:info@nasugroup.com"
                   className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-[#2EF5FF] text-[#2EF5FF] font-display uppercase tracking-wide text-lg md:text-xl hover:bg-[#2EF5FF] hover:text-[#12367F] transition-colors"
                 >
                   <Mail className="h-5 w-5" />
-                  info@connectmgt.com
+                  info@nasugroup.com
                 </a>
               </div>
             </div>

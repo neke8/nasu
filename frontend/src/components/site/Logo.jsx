@@ -19,10 +19,10 @@ const Logo = ({ className = '', withWordmark = true, size = 36, color = '#12367F
       </svg>
       {withWordmark && (
         <span
-          className="font-display text-3xl md:text-4xl tracking-tight leading-none"
+          className="font-display text-2xl md:text-3xl tracking-tight leading-none whitespace-nowrap"
           style={{ color }}
         >
-          CONNECT<span style={{ color }}>.</span>
+          Nasu Group
         </span>
       )}
     </span>

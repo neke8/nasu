@@ -1,6 +1,6 @@
 // Mock legal copy
 export const privacyPolicy = {
-  brand: 'Connect Management',
+  brand: 'Nasu Group',
   title: 'Privacy Policy',
   updated: '1 January 2026',
   sections: [
@@ -8,7 +8,7 @@ export const privacyPolicy = {
       id: 'introduction',
       title: 'Introduction',
       body: [
-        'Connect Management Ltd ("we," "us," or "our") is committed to protecting your privacy and ensuring the security of your personal data. This Privacy Policy explains how we collect, use, store, and protect the personal information you provide through our website (https://connectmgt.com/).',
+        'Nasu Group Ltd ("we," "us," or "our") is committed to protecting your privacy and ensuring the security of your personal data. This Privacy Policy explains how we collect, use, store, and protect the personal information you provide through our website (https://nasugroup.com/).',
         'By using our website, you agree to the collection and use of information in accordance with this policy. If you do not agree with our policies and practices, please do not use our services.'
       ]
     },
@@ -62,7 +62,7 @@ export const privacyPolicy = {
       id: 'your-rights',
       title: 'Your Rights',
       body: [
-        'You have the right to access, correct, erase, restrict or object to the processing of your personal data, request data portability and withdraw consent at any time. To exercise any of these rights, please contact us at info@connectmgt.com.'
+        'You have the right to access, correct, erase, restrict or object to the processing of your personal data, request data portability and withdraw consent at any time. To exercise any of these rights, please contact us at info@nasugroup.com.'
       ]
     },
     {
@@ -97,14 +97,14 @@ export const privacyPolicy = {
       id: 'contact',
       title: 'Contact Us',
       body: [
-        'If you have any questions about this Privacy Policy, please email info@connectmgt.com or write to Connect Management Ltd, London, United Kingdom.'
+        'If you have any questions about this Privacy Policy, please email info@nasugroup.com or write to Nasu Group Ltd, London, United Kingdom.'
       ]
     }
   ]
 };
 
 export const cookiePolicy = {
-  brand: 'Connect Management',
+  brand: 'Nasu Group',
   title: 'Cookie Policy',
   updated: '1 January 2026',
   sections: [
@@ -112,7 +112,7 @@ export const cookiePolicy = {
       id: 'introduction',
       title: 'Introduction',
       body: [
-        'This Cookie Policy explains how Connect Management Ltd ("we", "us", "our") uses cookies and similar tracking technologies on our website (https://connectmgt.com/). It should be read together with our Privacy Policy.',
+        'This Cookie Policy explains how Nasu Group Ltd ("we", "us", "our") uses cookies and similar tracking technologies on our website (https://nasugroup.com/). It should be read together with our Privacy Policy.',
         'By continuing to use our website, you agree to the use of cookies as described in this policy. You can change your preferences at any time via your browser settings or our cookie banner.'
       ]
     },
@@ -173,14 +173,14 @@ export const cookiePolicy = {
       id: 'contact',
       title: 'Contact us',
       body: [
-        'If you have any questions about our use of cookies, please email info@connectmgt.com or write to Connect Management Ltd, London, United Kingdom.'
+        'If you have any questions about our use of cookies, please email info@nasugroup.com or write to Nasu Group Ltd, London, United Kingdom.'
       ]
     }
   ]
 };
 
 export const termsOfService = {
-  brand: 'Connect Management',
+  brand: 'Nasu Group',
   title: 'Terms of Service',
   updated: '1 January 2026',
   sections: [
@@ -188,7 +188,7 @@ export const termsOfService = {
       id: 'agreement',
       title: 'Agreement to Terms',
       body: [
-        'These Terms of Service ("Terms") govern your access to and use of the Connect Management website and services. By using our services, you agree to be bound by these Terms. If you disagree with any part, please do not use our services.'
+        'These Terms of Service ("Terms") govern your access to and use of the Nasu Management website and services. By using our services, you agree to be bound by these Terms. If you disagree with any part, please do not use our services.'
       ]
     },
     {
@@ -216,7 +216,7 @@ export const termsOfService = {
       id: 'intellectual-property',
       title: 'Intellectual Property',
       body: [
-        'All content, trademarks, and intellectual property on the site are owned by or licensed to Connect Management Ltd. You may not copy, reproduce, modify or distribute any content without our prior written consent.'
+        'All content, trademarks, and intellectual property on the site are owned by or licensed to Nasu Group Ltd. You may not copy, reproduce, modify or distribute any content without our prior written consent.'
       ]
     },
     {
@@ -251,14 +251,14 @@ export const termsOfService = {
       id: 'liability',
       title: 'Limitation of Liability',
       body: [
-        'To the fullest extent permitted by law, Connect Management Ltd will not be liable for any indirect, incidental, special, consequential or punitive damages arising out of or in connection with your use of our services.'
+        'To the fullest extent permitted by law, Nasu Group Ltd will not be liable for any indirect, incidental, special, consequential or punitive damages arising out of or in connection with your use of our services.'
       ]
     },
     {
       id: 'indemnification',
       title: 'Indemnification',
       body: [
-        'You agree to indemnify and hold Connect Management Ltd harmless from any claims, damages, losses, liabilities and expenses arising out of your use of our services, your violation of these Terms or your infringement of any third-party rights.'
+        'You agree to indemnify and hold Nasu Group Ltd harmless from any claims, damages, losses, liabilities and expenses arising out of your use of our services, your violation of these Terms or your infringement of any third-party rights.'
       ]
     },
     {
@@ -286,7 +286,7 @@ export const termsOfService = {
       id: 'contact',
       title: 'Contact Us',
       body: [
-        'For any questions about these Terms, please email info@connectmgt.com or write to Connect Management Ltd, London, United Kingdom.'
+        'For any questions about these Terms, please email info@nasugroup.com or write to Nasu Group Ltd, London, United Kingdom.'
       ]
     }
   ]
