@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
-import { ArrowRight, ArrowLeft, Phone, Mail, Check } from 'lucide-react';
+import axios from 'axios';
+import { ArrowRight, ArrowLeft, Phone, Mail, Check, Loader2 } from 'lucide-react';
 import Navbar from '../components/site/Navbar';
 import Footer from '../components/site/Footer';
 
 const TOTAL_STEPS = 4;
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
 
 const TextField = ({ label, value, onChange, type = 'text', required }) => (
   <label className="block">
     <span className="sr-only">{label}</span>
-    <div className="relative rounded-2xl border-2 border-white/20 hover:border-white/40 focus-within:border-[#DEFC6B] transition-colors bg-[#374837]">
+    <div className="relative rounded-2xl border-2 border-white/20 hover:border-white/40 focus-within:border-[#2EF5FF] transition-colors bg-[#12367F]">
       <input
         type={type}
         value={value}
@@ -17,7 +20,7 @@ const TextField = ({ label, value, onChange, type = 'text', required }) => (
         placeholder=" "
         className="peer w-full bg-transparent px-6 pt-7 pb-3 font-display uppercase text-2xl md:text-3xl text-white placeholder-transparent focus:outline-none"
       />
-      <span className="pointer-events-none absolute left-6 top-3 text-xs font-display uppercase tracking-wider text-white/60 peer-focus:text-[#DEFC6B] transition-colors">
+      <span className="pointer-events-none absolute left-6 top-3 text-xs font-display uppercase tracking-wider text-white/60 peer-focus:text-[#2EF5FF] transition-colors">
         {label}{required && ' *'}
       </span>
     </div>
@@ -26,7 +29,7 @@ const TextField = ({ label, value, onChange, type = 'text', required }) => (
 
 const SocialField = ({ platform, value, onChange }) => (
   <label className="block">
-    <div className="rounded-full border-2 border-white/20 hover:border-white/40 focus-within:border-[#DEFC6B] transition-colors bg-transparent">
+    <div className="rounded-full border-2 border-white/20 hover:border-white/40 focus-within:border-[#2EF5FF] transition-colors bg-transparent">
       <div className="flex items-center px-6 py-4">
         <span className="font-display uppercase text-base md:text-lg tracking-wide text-white/85 w-32 shrink-0">
           {platform}
@@ -54,11 +57,11 @@ const Toggle = ({ value, onChange }) => {
           onClick={() => onChange('talent')}
           className={`relative px-7 py-3 rounded-full border-2 font-display uppercase tracking-wide text-lg md:text-xl transition-all ${
             isTalent
-              ? 'bg-[#DEFC6B] text-[#374837] border-[#DEFC6B]'
+              ? 'bg-[#2EF5FF] text-[#12367F] border-[#2EF5FF]'
               : 'bg-transparent text-white/60 border-white/30 hover:border-white/60'
           }`}
         >
-          <span className={`inline-block h-3 w-3 rounded-full mr-2 align-middle ${isTalent ? 'bg-[#374837]' : 'bg-white/40'}`} />
+          <span className={`inline-block h-3 w-3 rounded-full mr-2 align-middle ${isTalent ? 'bg-[#12367F]' : 'bg-white/40'}`} />
           Talent
         </button>
         <button
@@ -66,11 +69,11 @@ const Toggle = ({ value, onChange }) => {
           onClick={() => onChange('brand')}
           className={`relative px-7 py-3 rounded-full border-2 font-display uppercase tracking-wide text-lg md:text-xl transition-all ${
             !isTalent
-              ? 'bg-[#DEFC6B] text-[#374837] border-[#DEFC6B]'
+              ? 'bg-[#2EF5FF] text-[#12367F] border-[#2EF5FF]'
               : 'bg-transparent text-white/60 border-white/30 hover:border-white/60'
           }`}
         >
-          <span className={`inline-block h-3 w-3 rounded-full mr-2 align-middle ${!isTalent ? 'bg-[#374837]' : 'bg-white/40'}`} />
+          <span className={`inline-block h-3 w-3 rounded-full mr-2 align-middle ${!isTalent ? 'bg-[#12367F]' : 'bg-white/40'}`} />
           Brand
         </button>
       </div>
@@ -81,6 +84,8 @@ const Toggle = ({ value, onChange }) => {
 const Contact = () => {
   const [step, setStep] = useState(1);
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
   const [type, setType] = useState('talent');
   const [data, setData] = useState({
     firstName: '', lastName: '', phone: '', email: '',
@@ -98,27 +103,50 @@ const Contact = () => {
   const next = () => setStep((s) => Math.min(TOTAL_STEPS, s + 1));
   const back = () => setStep((s) => Math.max(1, s - 1));
 
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault();
-    // Frontend mock submission - persist to localStorage
+    setError('');
+    setSubmitting(true);
     try {
-      const all = JSON.parse(localStorage.getItem('connect_enquiries') || '[]');
-      all.push({ id: Date.now(), type, ...data, createdAt: new Date().toISOString() });
-      localStorage.setItem('connect_enquiries', JSON.stringify(all));
-    } catch (e2) { /* ignore */ }
-    setSubmitted(true);
+      const payload = {
+        type,
+        firstName: data.firstName,
+        lastName: data.lastName,
+        phone: data.phone,
+        email: data.email,
+        instagram: data.instagram,
+        tiktok: data.tiktok,
+        facebook: data.facebook,
+        youtube: data.youtube,
+        company: data.company,
+        role: data.role,
+        niche: data.niche,
+        followers: data.followers,
+        budget: data.budget,
+        timeline: data.timeline,
+        platforms: data.platforms,
+        message: data.message
+      };
+      await axios.post(`${API}/enquiries`, payload, { timeout: 15000 });
+      setSubmitted(true);
+    } catch (err) {
+      const msg = err?.response?.data?.detail || err?.message || 'Something went wrong. Please try again.';
+      setError(typeof msg === 'string' ? msg : 'Validation failed. Please check your inputs.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const progress = (step / TOTAL_STEPS) * 100;
 
   return (
-    <main className="min-h-screen" style={{ background: '#374837' }}>
+    <main className="min-h-screen" style={{ background: '#12367F' }}>
       <Navbar />
 
       <section className="pt-32 md:pt-40 pb-20 md:pb-28 relative overflow-hidden">
         {/* Decorative pattern */}
         <div className="absolute inset-0 pointer-events-none opacity-[0.05]" style={{
-          backgroundImage: 'radial-gradient(#DEFC6B 1.5px, transparent 1.5px)',
+          backgroundImage: 'radial-gradient(#2EF5FF 1.5px, transparent 1.5px)',
           backgroundSize: '28px 28px'
         }} />
 
@@ -132,7 +160,7 @@ const Contact = () => {
               >
                 <span className="text-white">Hey you,</span>
                 <br />
-                <span style={{ color: '#DEFC6B' }}>Don&apos;t be shy</span>
+                <span style={{ color: '#2EF5FF' }}>Don&apos;t be shy</span>
               </h1>
               <p className="mt-8 text-white/75 text-base md:text-lg leading-relaxed max-w-md">
                 Creators, we want to hear from you. Brands, we have the creators for your next
@@ -143,14 +171,14 @@ const Contact = () => {
               <div className="mt-10 space-y-4">
                 <a
                   href="tel:+442081039952"
-                  className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-[#DEFC6B] text-[#DEFC6B] font-display uppercase tracking-wide text-lg md:text-xl hover:bg-[#DEFC6B] hover:text-[#374837] transition-colors"
+                  className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-[#2EF5FF] text-[#2EF5FF] font-display uppercase tracking-wide text-lg md:text-xl hover:bg-[#2EF5FF] hover:text-[#12367F] transition-colors"
                 >
                   <Phone className="h-5 w-5" />
                   +44 208 103 9952
                 </a>
                 <a
                   href="mailto:info@connectmgt.com"
-                  className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-[#DEFC6B] text-[#DEFC6B] font-display uppercase tracking-wide text-lg md:text-xl hover:bg-[#DEFC6B] hover:text-[#374837] transition-colors"
+                  className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-[#2EF5FF] text-[#2EF5FF] font-display uppercase tracking-wide text-lg md:text-xl hover:bg-[#2EF5FF] hover:text-[#12367F] transition-colors"
                 >
                   <Mail className="h-5 w-5" />
                   info@connectmgt.com
@@ -161,19 +189,19 @@ const Contact = () => {
             {/* Right column - form */}
             <div className="lg:col-span-7">
               {submitted ? (
-                <div className="rounded-3xl border-2 border-[#DEFC6B] p-10 md:p-14 text-center bg-[#2e3e2e]">
-                  <div className="mx-auto h-16 w-16 rounded-full bg-[#DEFC6B] grid place-items-center mb-6">
-                    <Check className="h-8 w-8 text-[#374837]" />
+                <div className="rounded-3xl border-2 border-[#2EF5FF] p-10 md:p-14 text-center bg-[#2e3e2e]">
+                  <div className="mx-auto h-16 w-16 rounded-full bg-[#2EF5FF] grid place-items-center mb-6">
+                    <Check className="h-8 w-8 text-[#12367F]" />
                   </div>
                   <h2 className="font-display uppercase text-white" style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)', lineHeight: 0.9 }}>
-                    You&apos;re in. <span style={{ color: '#DEFC6B' }}>We&apos;ll be in touch.</span>
+                    You&apos;re in. <span style={{ color: '#2EF5FF' }}>We&apos;ll be in touch.</span>
                   </h2>
                   <p className="mt-4 text-white/75 max-w-md mx-auto">
                     Thanks for the message {data.firstName || ''} — our team will get back to you within 1–2 business days.
                   </p>
                   <button
                     type="button"
-                    onClick={() => { setSubmitted(false); setStep(1); setData({
+                    onClick={() => { setSubmitted(false); setError(''); setStep(1); setData({
                       firstName: '', lastName: '', phone: '', email: '',
                       instagram: '', tiktok: '', facebook: '', youtube: '',
                       company: '', role: '', niche: '', followers: '',
@@ -197,7 +225,7 @@ const Contact = () => {
                     <div className="h-1.5 w-full rounded-full bg-white/15 overflow-hidden">
                       <div
                         className="h-full rounded-full transition-all duration-500"
-                        style={{ width: `${progress}%`, background: '#DEFC6B' }}
+                        style={{ width: `${progress}%`, background: '#2EF5FF' }}
                       />
                     </div>
                   </div>
@@ -276,7 +304,7 @@ const Contact = () => {
                                 onClick={() => togglePlatform(p)}
                                 className={`px-5 py-2.5 rounded-full border-2 text-sm md:text-base font-medium transition-all ${
                                   on
-                                    ? 'bg-[#DEFC6B] text-[#374837] border-[#DEFC6B]'
+                                    ? 'bg-[#2EF5FF] text-[#12367F] border-[#2EF5FF]'
                                     : 'bg-transparent text-white/80 border-white/25 hover:border-white/60'
                                 }`}
                               >
@@ -309,7 +337,7 @@ const Contact = () => {
                         Anything else we should know?
                       </p>
                       <label className="block">
-                        <div className="rounded-2xl border-2 border-white/20 focus-within:border-[#DEFC6B] transition-colors bg-[#374837]">
+                        <div className="rounded-2xl border-2 border-white/20 focus-within:border-[#2EF5FF] transition-colors bg-[#12367F]">
                           <textarea
                             value={data.message}
                             onChange={(e) => update('message', e.target.value)}
@@ -351,13 +379,20 @@ const Contact = () => {
                     </div>
                   )}
 
+                  {/* Error banner */}
+                  {error && (
+                    <div className="rounded-2xl border-2 border-red-400/60 bg-red-500/10 px-5 py-4 text-sm text-red-200">
+                      {error}
+                    </div>
+                  )}
+
                   {/* Nav buttons */}
                   <div className="flex items-center justify-between pt-4">
                     <button
                       type="button"
                       onClick={back}
-                      disabled={step === 1}
-                      className={`btn-base btn-outline-light ${step === 1 ? 'opacity-30 pointer-events-none' : ''}`}
+                      disabled={step === 1 || submitting}
+                      className={`btn-base btn-outline-light ${step === 1 || submitting ? 'opacity-30 pointer-events-none' : ''}`}
                     >
                       <ArrowLeft className="h-4 w-4" />
                       Back
@@ -369,9 +404,18 @@ const Contact = () => {
                         <ArrowRight className="h-4 w-4" />
                       </button>
                     ) : (
-                      <button type="submit" className="btn-base btn-accent">
-                        Submit enquiry
-                        <ArrowRight className="h-4 w-4" />
+                      <button type="submit" disabled={submitting} className={`btn-base btn-accent ${submitting ? 'opacity-70 pointer-events-none' : ''}`}>
+                        {submitting ? (
+                          <>
+                            <Loader2 className="h-4 w-4 animate-spin" />
+                            Submitting...
+                          </>
+                        ) : (
+                          <>
+                            Submit enquiry
+                            <ArrowRight className="h-4 w-4" />
+                          </>
+                        )}
                       </button>
                     )}
                   </div>

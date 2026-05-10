@@ -9,19 +9,19 @@ import { offerings } from '../data/mock';
 const Pill = ({ children, dark }) => (
   <span
     className="inline-block px-4 py-1.5 rounded-md font-display uppercase tracking-wider text-sm md:text-base"
-    style={{ background: '#DEFC6B', color: '#374837' }}
+    style={{ background: '#2EF5FF', color: '#12367F' }}
   >
     {children}
   </span>
 );
 
 const OfferingsHero = () => (
-  <section className="relative pt-28 md:pt-32 overflow-hidden" style={{ background: '#374837', color: '#FFFFFF' }}>
+  <section className="relative pt-28 md:pt-32 overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
     {/* Decorative soft "C" shape */}
     <div
       aria-hidden
       className="absolute -right-40 top-1/4 w-[55vw] max-w-[800px] aspect-square pointer-events-none opacity-[0.07] rounded-[45%]"
-      style={{ background: '#DEFC6B' }}
+      style={{ background: '#2EF5FF' }}
     />
     <div className="container-x px-6 pt-12 md:pt-20 pb-20 md:pb-28 relative">
       <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-end">
@@ -34,15 +34,15 @@ const OfferingsHero = () => (
             <br />
             <span className="text-white">Creators</span>
             <br />
-            <span style={{ color: '#DEFC6B' }}>With Their</span>
+            <span style={{ color: '#2EF5FF' }}>With Their</span>
             <br />
-            <span style={{ color: '#DEFC6B' }}>Dream Brands</span>
+            <span style={{ color: '#2EF5FF' }}>Dream Brands</span>
           </h1>
         </div>
         <div className="lg:col-span-5 space-y-6 text-white/85 text-base md:text-lg leading-relaxed lg:pb-6">
           <p>
             Your ticket to more eyeballs, action and growth. We connect creators and{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#DEFC6B] hover:text-[#DEFC6B]">
+            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#2EF5FF]">
               micro-creators
             </a>{' '}
             with life-changing brands to help you roll out impactful social-first strategies and
@@ -69,7 +69,7 @@ const OfferingsIntro = () => (
     <div className="container-x px-6 text-center">
       <Pill>Our Offerings</Pill>
       <h2
-        className="font-display uppercase text-[#374837] text-balance mt-8 max-w-5xl mx-auto"
+        className="font-display uppercase text-[#12367F] text-balance mt-8 max-w-5xl mx-auto"
         style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
       >
         No one does creator marketing
@@ -86,7 +86,7 @@ const OfferingRow = ({ item, index }) => {
     <div className="container-x px-6 py-14 md:py-20">
       <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
         <div className={`lg:col-span-6 ${reverse ? 'lg:order-2' : ''}`}>
-          <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-[#374837]/10 group">
+          <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-[#12367F]/10 group">
             <img
               src={item.image}
               alt={item.title}
@@ -96,16 +96,16 @@ const OfferingRow = ({ item, index }) => {
           </div>
         </div>
         <div className={`lg:col-span-6 ${reverse ? 'lg:order-1' : ''}`}>
-          <p className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#374837]/60 font-medium mb-5">
+          <p className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#12367F]/60 font-medium mb-5">
             0{index + 1} / 0{offerings.length}
           </p>
           <h3
-            className="font-display uppercase text-[#374837]"
+            className="font-display uppercase text-[#12367F]"
             style={{ fontSize: 'clamp(2rem, 4.5vw, 4rem)', lineHeight: 0.95 }}
           >
             {item.title}
           </h3>
-          <div className="mt-6 space-y-5 text-[#374837]/85 text-base md:text-lg leading-relaxed">
+          <div className="mt-6 space-y-5 text-[#12367F]/85 text-base md:text-lg leading-relaxed">
             {item.body.map((p, i) => <p key={i}>{p}</p>)}
           </div>
           <div className="mt-8">
@@ -121,11 +121,11 @@ const OfferingRow = ({ item, index }) => {
 
 const Offerings = () => {
   return (
-    <main className="bg-white text-[#374837]">
+    <main className="bg-white text-[#12367F]">
       <Navbar />
       <OfferingsHero />
       <OfferingsIntro />
-      <div className="divide-y divide-[#374837]/10">
+      <div className="divide-y divide-[#12367F]/10">
         {offerings.map((o, i) => (
           <OfferingRow key={i} item={o} index={i} />
         ))}

@@ -7,7 +7,7 @@ import About from './pages/About';
 import Offerings from './pages/Offerings';
 import BlogIndex from './pages/BlogIndex';
 import LegalPage from './pages/LegalPage';
-import { privacyPolicy, termsOfService } from './data/legal';
+import { privacyPolicy, termsOfService, cookiePolicy } from './data/legal';
 
 function App() {
   return (
@@ -34,6 +34,9 @@ function App() {
           <Route path="/terms" element={<LegalPage doc={termsOfService} />} />
           <Route path="/agency/terms-conditions" element={<LegalPage doc={termsOfService} />} />
           <Route path="/management/terms-conditions" element={<LegalPage doc={termsOfService} />} />
+          <Route path="/cookie-policy" element={<LegalPage doc={cookiePolicy} />} />
+          <Route path="/agency/cookie-policy" element={<LegalPage doc={cookiePolicy} />} />
+          <Route path="/management/cookie-policy" element={<LegalPage doc={cookiePolicy} />} />
           <Route path="/enquiry" element={<Contact />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>

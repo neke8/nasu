@@ -1,12 +1,12 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
 from pathlib import Path
-from pydantic import BaseModel, Field, ConfigDict
-from typing import List
+from pydantic import BaseModel, Field, ConfigDict, EmailStr
+from typing import List, Optional, Literal
 import uuid
 from datetime import datetime, timezone
 
@@ -65,6 +65,59 @@ async def get_status_checks():
             check['timestamp'] = datetime.fromisoformat(check['timestamp'])
     
     return status_checks
+
+
+# ---------- Enquiries ----------
+class EnquiryCreate(BaseModel):
+    type: Literal['talent', 'brand'] = 'talent'
+    firstName: str = Field(..., min_length=1, max_length=80)
+    lastName: str = Field(..., min_length=1, max_length=80)
+    phone: str = Field(..., min_length=4, max_length=40)
+    email: EmailStr
+    instagram: Optional[str] = ''
+    tiktok: Optional[str] = ''
+    facebook: Optional[str] = ''
+    youtube: Optional[str] = ''
+    company: Optional[str] = ''
+    role: Optional[str] = ''
+    niche: Optional[str] = ''
+    followers: Optional[str] = ''
+    budget: Optional[str] = ''
+    timeline: Optional[str] = ''
+    platforms: List[str] = Field(default_factory=list)
+    message: Optional[str] = ''
+
+
+class Enquiry(EnquiryCreate):
+    model_config = ConfigDict(extra='ignore')
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    createdAt: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+
+
+@api_router.post("/enquiries", response_model=Enquiry, status_code=201)
+async def create_enquiry(payload: EnquiryCreate):
+    obj = Enquiry(**payload.model_dump())
+    doc = obj.model_dump()
+    doc['createdAt'] = doc['createdAt'].isoformat()
+    try:
+        await db.enquiries.insert_one(doc)
+    except Exception as e:
+        logger.exception("Failed to insert enquiry")
+        raise HTTPException(status_code=500, detail="Failed to save enquiry")
+    return obj
+
+
+@api_router.get("/enquiries", response_model=List[Enquiry])
+async def list_enquiries(limit: int = 100):
+    items = await db.enquiries.find({}, {"_id": 0}).sort("createdAt", -1).to_list(limit)
+    for it in items:
+        if isinstance(it.get('createdAt'), str):
+            try:
+                it['createdAt'] = datetime.fromisoformat(it['createdAt'])
+            except Exception:
+                pass
+    return items
+
 
 # Include the router in the main app
 app.include_router(api_router)

@@ -12,7 +12,7 @@ import Footer from '../components/site/Footer';
 
 const Agency = () => {
   return (
-    <main className="bg-white text-[#374837]">
+    <main className="bg-white text-[#12367F]">
       <Navbar />
       <Hero />
       <LogoMarquee />

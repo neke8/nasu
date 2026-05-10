@@ -8,13 +8,13 @@ import Footer from '../components/site/Footer';
 import { services } from '../data/mock';
 
 const ServicesHero = () => (
-  <section className="relative pt-32 md:pt-40 pb-20 md:pb-28 overflow-hidden" style={{ background: '#374837', color: '#FFFFFF' }}>
+  <section className="relative pt-32 md:pt-40 pb-20 md:pb-28 overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
     {/* Decorative connect "C" shape */}
     <div
       aria-hidden
       className="absolute -right-32 top-10 w-[60vw] max-w-[800px] aspect-square pointer-events-none opacity-[0.07]"
       style={{
-        background: '#DEFC6B',
+        background: '#2EF5FF',
         WebkitMaskImage:
           'radial-gradient(circle at 30% 50%, transparent 35%, black 36%)',
         maskImage:
@@ -33,11 +33,11 @@ const ServicesHero = () => (
             <br />
             <span className="text-white">Social-First</span>
             <br />
-            <span style={{ color: '#DEFC6B' }}>Influencer</span>
+            <span style={{ color: '#2EF5FF' }}>Influencer</span>
             <br />
-            <span style={{ color: '#DEFC6B' }}>Marketing Services</span>
+            <span style={{ color: '#2EF5FF' }}>Marketing Services</span>
             <br />
-            <span style={{ color: '#DEFC6B' }}>Under One Roof</span>
+            <span style={{ color: '#2EF5FF' }}>Under One Roof</span>
           </h1>
         </div>
         <div className="lg:col-span-5 space-y-5 text-white/85 text-base md:text-lg leading-relaxed lg:pb-6">
@@ -49,7 +49,7 @@ const ServicesHero = () => (
           </p>
           <p>
             That expertise extends beyond managed talent. Through{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#DEFC6B] hover:text-[#DEFC6B]">
+            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#2EF5FF]">
               Connect Academy
             </a>
             , we support and scale high-potential micro-creators, giving brands access to authentic
@@ -72,12 +72,12 @@ const ServicesIntro = () => (
     <div className="container-x px-6 text-center">
       <span
         className="inline-block px-4 py-1.5 rounded-md font-display uppercase tracking-wider text-sm md:text-base"
-        style={{ background: '#DEFC6B', color: '#374837' }}
+        style={{ background: '#2EF5FF', color: '#12367F' }}
       >
         Our Services
       </span>
       <h2
-        className="font-display uppercase text-[#374837] text-balance mt-8 max-w-5xl mx-auto"
+        className="font-display uppercase text-[#12367F] text-balance mt-8 max-w-5xl mx-auto"
         style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
       >
         You. Our creator network.
@@ -98,27 +98,27 @@ const ServiceRow = ({ service, index }) => {
         }`}
       >
         <div className={`lg:col-span-6 ${reverse ? 'lg:order-2' : ''}`}>
-          <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-[#374837]/10 group">
+          <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-[#12367F]/10 group">
             <img
               src={service.image}
               alt={service.title}
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#374837]/30" />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#12367F]/30" />
           </div>
         </div>
         <div className={`lg:col-span-6 ${reverse ? 'lg:order-1' : ''}`}>
-          <p className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#374837]/60 font-medium mb-5">
+          <p className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#12367F]/60 font-medium mb-5">
             0{index + 1} / 0{services.length}
           </p>
           <h3
-            className="font-display uppercase text-[#374837]"
+            className="font-display uppercase text-[#12367F]"
             style={{ fontSize: 'clamp(2.25rem, 5vw, 4.5rem)', lineHeight: 0.95 }}
           >
             {service.title}
           </h3>
-          <div className="mt-6 space-y-5 text-[#374837]/85 text-base md:text-lg leading-relaxed">
+          <div className="mt-6 space-y-5 text-[#12367F]/85 text-base md:text-lg leading-relaxed">
             {service.detail.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
@@ -136,12 +136,12 @@ const ServiceRow = ({ service, index }) => {
 
 const Services = () => {
   return (
-    <main className="bg-white text-[#374837]">
+    <main className="bg-white text-[#12367F]">
       <Navbar />
       <ServicesHero />
       <LogoMarquee />
       <ServicesIntro />
-      <div className="divide-y divide-[#374837]/10">
+      <div className="divide-y divide-[#12367F]/10">
         {services.map((s, i) => (
           <ServiceRow key={s.id} service={s} index={i} />
         ))}

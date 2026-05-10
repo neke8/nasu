@@ -7,10 +7,10 @@ const Services = () => {
   const active = services.find((s) => s.id === openId) || services[0];
 
   return (
-    <section id="services" className="section" style={{ background: '#374837', color: '#FFFFFF' }}>
+    <section id="services" className="section" style={{ background: '#12367F', color: '#FFFFFF' }}>
       <div className="container-x">
         <div className="flex items-center gap-3 mb-6">
-          <span className="h-2 w-2 rounded-full" style={{ background: '#DEFC6B' }} />
+          <span className="h-2 w-2 rounded-full" style={{ background: '#2EF5FF' }} />
           <span className="text-xs md:text-sm uppercase tracking-[0.25em] font-medium text-white/70">
             Our Services
           </span>
@@ -19,7 +19,7 @@ const Services = () => {
           className="font-display uppercase text-balance max-w-5xl"
           style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
         >
-          The <span style={{ color: '#DEFC6B' }}>full stack</span> of social-first services your brand needs to grow.
+          The <span style={{ color: '#2EF5FF' }}>full stack</span> of social-first services your brand needs to grow.
         </h2>
 
         <div className="mt-14 md:mt-20 grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
@@ -53,7 +53,7 @@ const Services = () => {
                     >
                       <span
                         className={`font-display uppercase transition-colors ${
-                          isOpen ? 'text-[#DEFC6B]' : 'text-white group-hover:text-[#DEFC6B]'
+                          isOpen ? 'text-[#2EF5FF]' : 'text-white group-hover:text-[#2EF5FF]'
                         }`}
                         style={{ fontSize: 'clamp(1.6rem, 3.5vw, 3rem)' }}
                       >
@@ -61,7 +61,7 @@ const Services = () => {
                       </span>
                       <span
                         className={`shrink-0 h-10 w-10 md:h-12 md:w-12 rounded-full grid place-items-center transition-colors ${
-                          isOpen ? 'bg-[#DEFC6B] text-[#374837]' : 'bg-white/10 text-white group-hover:bg-white/20'
+                          isOpen ? 'bg-[#2EF5FF] text-[#12367F]' : 'bg-white/10 text-white group-hover:bg-white/20'
                         }`}
                       >
                         {isOpen ? <Minus className="h-5 w-5" /> : <Plus className="h-5 w-5" />}
@@ -78,7 +78,7 @@ const Services = () => {
                         </p>
                         <a
                           href="#contact"
-                          className="mt-5 inline-flex items-center gap-2 text-[#DEFC6B] hover:translate-x-1 transition-transform"
+                          className="mt-5 inline-flex items-center gap-2 text-[#2EF5FF] hover:translate-x-1 transition-transform"
                         >
                           Learn more <ArrowUpRight className="h-4 w-4" />
                         </a>

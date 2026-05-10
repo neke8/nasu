@@ -10,7 +10,7 @@ const PAGE_SIZE = 6;
 const Pill = ({ children }) => (
   <span
     className="inline-block px-4 py-1.5 rounded-md font-display uppercase tracking-wider text-sm md:text-base"
-    style={{ background: '#DEFC6B', color: '#374837' }}
+    style={{ background: '#2EF5FF', color: '#12367F' }}
   >
     {children}
   </span>
@@ -21,7 +21,7 @@ const BlogHero = () => (
     <div className="container-x px-6">
       <Pill>Blog</Pill>
       <h1
-        className="mt-8 font-display uppercase text-[#374837] text-balance max-w-6xl"
+        className="mt-8 font-display uppercase text-[#12367F] text-balance max-w-6xl"
         style={{ fontSize: 'clamp(2.5rem, 8vw, 8.5rem)', lineHeight: 0.9 }}
       >
         The latest industry insights
@@ -35,7 +35,7 @@ const BlogHero = () => (
 const Filters = ({ active, onChange }) => (
   <div className="container-x px-6 pb-10 md:pb-14">
     <div className="flex flex-wrap items-center gap-3">
-      <span className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#374837]/60 font-medium mr-1">
+      <span className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#12367F]/60 font-medium mr-1">
         Filter by:
       </span>
       {blogCategories.map((cat) => {
@@ -46,8 +46,8 @@ const Filters = ({ active, onChange }) => (
             onClick={() => onChange(cat)}
             className={`px-5 py-2.5 rounded-xl border-2 text-sm md:text-base font-display uppercase tracking-wide transition-all ${
               isActive
-                ? 'bg-[#374837] text-white border-[#374837]'
-                : 'bg-white text-[#374837] border-[#374837]/20 hover:border-[#374837]'
+                ? 'bg-[#12367F] text-white border-[#12367F]'
+                : 'bg-white text-[#12367F] border-[#12367F]/20 hover:border-[#12367F]'
             }`}
           >
             {cat}
@@ -76,11 +76,11 @@ const BlogCard = ({ post }) => (
     <div className="absolute top-5 left-5 right-5 flex items-center gap-3 flex-wrap">
       <span
         className="inline-block px-3 py-1.5 rounded-md font-display uppercase tracking-wider text-xs md:text-sm"
-        style={{ background: '#DEFC6B', color: '#374837' }}
+        style={{ background: '#2EF5FF', color: '#12367F' }}
       >
         {post.category}
       </span>
-      <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white/95 text-[#374837] font-display uppercase tracking-wider text-xs md:text-sm">
+      <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white/95 text-[#12367F] font-display uppercase tracking-wider text-xs md:text-sm">
         <Clock className="h-3.5 w-3.5" />
         {post.readTime}
       </span>
@@ -94,7 +94,7 @@ const BlogCard = ({ post }) => (
       <p className="mt-4 text-white/85 text-sm md:text-base max-w-md">{post.excerpt}</p>
     </div>
     <div
-      className="absolute bottom-5 right-5 h-12 w-12 md:h-14 md:w-14 grid place-items-center rounded-xl border-2 border-white/40 text-white group-hover:bg-[#DEFC6B] group-hover:text-[#374837] group-hover:border-[#DEFC6B] transition-colors"
+      className="absolute bottom-5 right-5 h-12 w-12 md:h-14 md:w-14 grid place-items-center rounded-xl border-2 border-white/40 text-white group-hover:bg-[#2EF5FF] group-hover:text-[#12367F] group-hover:border-[#2EF5FF] transition-colors"
     >
       <ArrowUpRight className="h-5 w-5 md:h-6 md:w-6" />
     </div>
@@ -119,7 +119,7 @@ const Blog = () => {
   const hasMore = visible < filtered.length;
 
   return (
-    <main className="bg-white text-[#374837]">
+    <main className="bg-white text-[#12367F]">
       <Navbar />
       <BlogHero />
       <Filters active={active} onChange={handleChange} />
@@ -127,7 +127,7 @@ const Blog = () => {
       <section className="pb-20 md:pb-28" style={{ background: '#FFFFFF' }}>
         <div className="container-x px-6">
           {filtered.length === 0 ? (
-            <div className="py-24 text-center text-[#374837]/60">
+            <div className="py-24 text-center text-[#12367F]/60">
               No articles in this category yet.
             </div>
           ) : (
@@ -142,13 +142,13 @@ const Blog = () => {
             {hasMore ? (
               <button
                 onClick={() => setVisible((v) => v + PAGE_SIZE)}
-                className="h-28 w-28 md:h-32 md:w-32 rounded-full bg-[#374837] text-[#DEFC6B] font-display uppercase tracking-wide grid place-items-center hover:scale-[1.04] transition-transform"
+                className="h-28 w-28 md:h-32 md:w-32 rounded-full bg-[#12367F] text-[#2EF5FF] font-display uppercase tracking-wide grid place-items-center hover:scale-[1.04] transition-transform"
               >
                 More
               </button>
             ) : (
               filtered.length > PAGE_SIZE && (
-                <p className="text-sm text-[#374837]/60 uppercase tracking-wider">You&rsquo;ve reached the end.</p>
+                <p className="text-sm text-[#12367F]/60 uppercase tracking-wider">You&rsquo;ve reached the end.</p>
               )
             )}
           </div>

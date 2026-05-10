@@ -103,6 +103,82 @@ export const privacyPolicy = {
   ]
 };
 
+export const cookiePolicy = {
+  brand: 'Connect Management',
+  title: 'Cookie Policy',
+  updated: '1 January 2026',
+  sections: [
+    {
+      id: 'introduction',
+      title: 'Introduction',
+      body: [
+        'This Cookie Policy explains how Connect Management Ltd ("we", "us", "our") uses cookies and similar tracking technologies on our website (https://connectmgt.com/). It should be read together with our Privacy Policy.',
+        'By continuing to use our website, you agree to the use of cookies as described in this policy. You can change your preferences at any time via your browser settings or our cookie banner.'
+      ]
+    },
+    {
+      id: 'what-are-cookies',
+      title: 'What are cookies?',
+      body: [
+        'Cookies are small text files placed on your device by websites you visit. They are widely used to make websites work, or work more efficiently, as well as to provide information to the owners of the site.',
+        'Similar technologies include pixels, web beacons, local storage and software development kits (SDKs).'
+      ]
+    },
+    {
+      id: 'types',
+      title: 'Types of cookies we use',
+      body: [
+        '\u2022 Strictly necessary cookies: required for the operation of our site (e.g. session, security).',
+        '\u2022 Performance cookies: collect anonymous information about how visitors use our site so we can improve it.',
+        '\u2022 Functionality cookies: remember choices you make to give you a more personalised experience.',
+        '\u2022 Targeting / advertising cookies: used to deliver relevant adverts and measure campaign effectiveness.'
+      ]
+    },
+    {
+      id: 'third-party',
+      title: 'Third-party cookies',
+      body: [
+        'We may allow trusted third parties to set cookies through our website, including analytics providers (e.g. Google Analytics), advertising networks (e.g. Meta) and embedded content providers (e.g. YouTube, Vimeo). These third parties have their own cookie policies and we recommend you review them.'
+      ]
+    },
+    {
+      id: 'duration',
+      title: 'How long do cookies last?',
+      body: [
+        'Session cookies are temporary and are deleted when you close your browser. Persistent cookies remain on your device until they expire or are deleted manually. The exact lifespan varies by cookie.'
+      ]
+    },
+    {
+      id: 'managing',
+      title: 'Managing your cookie preferences',
+      body: [
+        'You can accept or decline non-essential cookies through our cookie banner when you first visit. You can also block or delete cookies via your browser settings. If you disable cookies, some parts of our website may not function as intended.'
+      ]
+    },
+    {
+      id: 'do-not-track',
+      title: 'Do Not Track',
+      body: [
+        'Some browsers offer a "Do Not Track" feature. Because there is no industry standard for how to respond to such signals, we do not currently respond to Do Not Track requests, but we do honour your choices made through our cookie banner.'
+      ]
+    },
+    {
+      id: 'changes',
+      title: 'Changes to this Cookie Policy',
+      body: [
+        'We may update this Cookie Policy from time to time. The "Last updated" date at the top of this page indicates when the most recent change was made. We encourage you to review this page regularly.'
+      ]
+    },
+    {
+      id: 'contact',
+      title: 'Contact us',
+      body: [
+        'If you have any questions about our use of cookies, please email info@connectmgt.com or write to Connect Management Ltd, London, United Kingdom.'
+      ]
+    }
+  ]
+};
+
 export const termsOfService = {
   brand: 'Connect Management',
   title: 'Terms of Service',

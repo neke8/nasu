@@ -8,18 +8,18 @@ const Hero = () => {
       <div className="container-x px-6">
         {/* Eyebrow */}
         <div className="flex items-center gap-3 mb-6">
-          <span className="h-2 w-2 rounded-full" style={{ background: '#DEFC6B' }} />
-          <span className="text-xs md:text-sm uppercase tracking-[0.2em] font-medium text-[#374837]/70">
+          <span className="h-2 w-2 rounded-full" style={{ background: '#2EF5FF' }} />
+          <span className="text-xs md:text-sm uppercase tracking-[0.2em] font-medium text-[#12367F]/70">
             Connect Agency
           </span>
         </div>
 
         <h1
-          className="font-display uppercase text-[#374837] text-balance"
+          className="font-display uppercase text-[#12367F] text-balance"
           style={{ fontSize: 'clamp(3rem, 9vw, 9.5rem)', lineHeight: 0.88 }}
         >
           The 360<sup className="text-[0.4em] align-super">°</sup> Social-First<br />
-          <span className="inline-block px-3 md:px-5 py-1 md:py-2 rounded-2xl mt-2" style={{ background: '#DEFC6B' }}>
+          <span className="inline-block px-3 md:px-5 py-1 md:py-2 rounded-2xl mt-2" style={{ background: '#2EF5FF' }}>
             Influencer Marketing
           </span>{' '}
           Agency

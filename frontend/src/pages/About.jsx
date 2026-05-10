@@ -9,14 +9,14 @@ import { aboutHeroImages, stats, awards, whatWeDo, team } from '../data/mock';
 const Pill = ({ children, light }) => (
   <span
     className="inline-block px-4 py-1.5 rounded-md font-display uppercase tracking-wider text-sm md:text-base"
-    style={{ background: '#DEFC6B', color: '#374837' }}
+    style={{ background: '#2EF5FF', color: '#12367F' }}
   >
     {children}
   </span>
 );
 
 const AboutHero = () => (
-  <section className="relative pt-28 md:pt-32 overflow-hidden" style={{ background: '#374837', color: '#FFFFFF' }}>
+  <section className="relative pt-28 md:pt-32 overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
     <div className="container-x px-6 pt-12 md:pt-20 pb-16 md:pb-24 relative">
       <div className="grid lg:grid-cols-12 gap-10 items-end">
         <div className="lg:col-span-7">
@@ -27,9 +27,9 @@ const AboutHero = () => (
           >
             <span className="text-white">The People</span>
             <br />
-            <span style={{ color: '#DEFC6B' }}>Connecting</span>
+            <span style={{ color: '#2EF5FF' }}>Connecting</span>
             <br />
-            <span style={{ color: '#DEFC6B' }}>Brands &amp; Creators</span>
+            <span style={{ color: '#2EF5FF' }}>Brands &amp; Creators</span>
           </h1>
         </div>
         <div className="lg:col-span-5">
@@ -65,17 +65,17 @@ const LifeAtConnect = () => (
       <div className="mt-8 grid lg:grid-cols-12 gap-10 lg:gap-16">
         <div className="lg:col-span-7">
           <h2
-            className="font-display uppercase text-[#374837] text-balance"
+            className="font-display uppercase text-[#12367F] text-balance"
             style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
           >
             Where the culture is contagious,
             <br />
             the energy is infectious &amp;
             <br />
-            <span style={{ background: '#DEFC6B' }} className="px-2 rounded-md">the campaigns go viral</span>
+            <span style={{ background: '#2EF5FF' }} className="px-2 rounded-md">the campaigns go viral</span>
           </h2>
         </div>
-        <div className="lg:col-span-5 space-y-5 text-[#374837]/85 text-base md:text-lg leading-relaxed">
+        <div className="lg:col-span-5 space-y-5 text-[#12367F]/85 text-base md:text-lg leading-relaxed">
           <p>
             It started in 2020 when we saw something was missing. If celebrities had talent agents,
             why shouldn&apos;t social-first creators? We knew talent was being held back because
@@ -113,16 +113,16 @@ const Stats = () => (
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
         {stats.map((s) => (
           <div key={s.label}>
-            <p className="font-display uppercase text-[#374837]/85 text-xl md:text-2xl pb-3 border-b-2 border-[#374837]/20">
+            <p className="font-display uppercase text-[#12367F]/85 text-xl md:text-2xl pb-3 border-b-2 border-[#12367F]/20">
               {s.label}
             </p>
             <p
-              className="mt-8 font-display text-[#374837]"
+              className="mt-8 font-display text-[#12367F]"
               style={{ fontSize: 'clamp(3.5rem, 8vw, 8rem)', lineHeight: 0.9 }}
             >
               {s.value}
             </p>
-            <p className="mt-6 text-[#374837]/75 text-sm md:text-base leading-relaxed">{s.body}</p>
+            <p className="mt-6 text-[#12367F]/75 text-sm md:text-base leading-relaxed">{s.body}</p>
           </div>
         ))}
       </div>
@@ -134,7 +134,7 @@ const AwardCard = ({ award }) => (
   <div className="shrink-0 w-[220px] md:w-[260px] aspect-[3/4] rounded-3xl border border-white/10 bg-white/[0.04] grid place-items-center p-8 hover:bg-white/[0.08] transition-colors whitespace-normal">
     <div className="text-center">
       <p className="font-display uppercase text-white text-xl md:text-2xl leading-tight whitespace-normal">{award.tag}</p>
-      <div className="mt-4 h-px w-12 bg-[#DEFC6B] mx-auto" />
+      <div className="mt-4 h-px w-12 bg-[#2EF5FF] mx-auto" />
       <p className="mt-4 text-white/60 text-xs md:text-sm uppercase tracking-wider whitespace-normal">
         {award.name.replace(award.tag + ' \u2014 ', '')}
       </p>
@@ -145,9 +145,9 @@ const AwardCard = ({ award }) => (
 const Awards = () => {
   const items = [...awards, ...awards];
   return (
-    <section className="section relative overflow-hidden" style={{ background: '#374837', color: '#FFFFFF' }}>
+    <section className="section relative overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
       <div className="absolute inset-0 pointer-events-none opacity-[0.04]" style={{
-        backgroundImage: 'radial-gradient(#DEFC6B 1.5px, transparent 1.5px)',
+        backgroundImage: 'radial-gradient(#2EF5FF 1.5px, transparent 1.5px)',
         backgroundSize: '28px 28px'
       }} />
       <div className="container-x relative">
@@ -159,7 +159,7 @@ const Awards = () => {
           >
             <span className="text-white">We&apos;re proud to be recognised for</span>
             <br />
-            <span style={{ background: '#DEFC6B', color: '#374837' }} className="inline-block px-3 py-1 rounded-lg mt-3">
+            <span style={{ background: '#2EF5FF', color: '#12367F' }} className="inline-block px-3 py-1 rounded-lg mt-3">
               Our exceptional company culture
             </span>
           </h2>
@@ -182,7 +182,7 @@ const WhatWeDo = () => (
       <div className="text-center">
         <Pill>What we do</Pill>
         <h2
-          className="mt-8 font-display uppercase text-[#374837] text-balance max-w-5xl mx-auto"
+          className="mt-8 font-display uppercase text-[#12367F] text-balance max-w-5xl mx-auto"
           style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
         >
           Opening doors and changing
@@ -197,18 +197,18 @@ const WhatWeDo = () => (
           return (
             <div key={i} className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
               <div className={`lg:col-span-6 ${reverse ? 'lg:order-2' : ''}`}>
-                <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-[#374837]/10">
+                <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-[#12367F]/10">
                   <img src={item.image} alt={item.title} loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
                 </div>
               </div>
               <div className={`lg:col-span-6 ${reverse ? 'lg:order-1' : ''}`}>
                 <h3
-                  className="font-display uppercase text-[#374837]"
+                  className="font-display uppercase text-[#12367F]"
                   style={{ fontSize: 'clamp(2rem, 4.5vw, 4rem)', lineHeight: 0.95 }}
                 >
                   {item.title}
                 </h3>
-                <div className="mt-6 space-y-5 text-[#374837]/85 text-base md:text-lg leading-relaxed">
+                <div className="mt-6 space-y-5 text-[#12367F]/85 text-base md:text-lg leading-relaxed">
                   {item.body.map((p, j) => <p key={j}>{p}</p>)}
                 </div>
                 <div className="mt-8">
@@ -232,12 +232,12 @@ const Team = () => (
         <div>
           <Pill>Our Team</Pill>
           <h2
-            className="mt-8 font-display uppercase text-[#374837] text-balance max-w-3xl"
+            className="mt-8 font-display uppercase text-[#12367F] text-balance max-w-3xl"
             style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
           >
             Our people make us
             <br />
-            <span style={{ background: '#DEFC6B' }} className="px-2 rounded-md">who we are</span>
+            <span style={{ background: '#2EF5FF' }} className="px-2 rounded-md">who we are</span>
           </h2>
         </div>
       </div>
@@ -245,15 +245,15 @@ const Team = () => (
       <div className="grid grid-cols-2 md:grid-cols-3 gap-5 md:gap-6">
         {team.map((m) => (
           <a key={m.name} href={m.linkedin} className="group block">
-            <div className="relative rounded-3xl overflow-hidden aspect-[3/4] bg-[#374837]/10">
+            <div className="relative rounded-3xl overflow-hidden aspect-[3/4] bg-[#12367F]/10">
               <img
                 src={m.image}
                 alt={m.name}
                 loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
               />
-              <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#374837]/85" />
-              <div className="absolute top-4 right-4 h-10 w-10 rounded-full bg-[#DEFC6B] text-[#374837] grid place-items-center opacity-0 group-hover:opacity-100 transition-opacity">
+              <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#12367F]/85" />
+              <div className="absolute top-4 right-4 h-10 w-10 rounded-full bg-[#2EF5FF] text-[#12367F] grid place-items-center opacity-0 group-hover:opacity-100 transition-opacity">
                 <Linkedin className="h-5 w-5" />
               </div>
               <div className="absolute bottom-5 left-5 right-5 text-white">
@@ -270,7 +270,7 @@ const Team = () => (
 
 const About = () => {
   return (
-    <main className="bg-white text-[#374837]">
+    <main className="bg-white text-[#12367F]">
       <Navbar />
       <AboutHero />
       <LifeAtConnect />

@@ -10,7 +10,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background: #FFFFFF;
-  color: #374837;
+  color: #12367F;
 }
 
 code {
@@ -66,29 +66,29 @@ code {
 html { scroll-behavior: smooth; }
 
 /* Selection */
-::selection { background: #DEFC6B; color: #374837; }
+::selection { background: #2EF5FF; color: #12367F; }
 
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 130 14% 25%;
+    --foreground: 224 75% 29%;
     --card: 0 0% 100%;
-    --card-foreground: 130 14% 25%;
+    --card-foreground: 224 75% 29%;
     --popover: 0 0% 100%;
-    --popover-foreground: 130 14% 25%;
-    --primary: 130 14% 25%;
+    --popover-foreground: 224 75% 29%;
+    --primary: 224 75% 29%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 75 95% 70%;
-    --secondary-foreground: 130 14% 25%;
+    --secondary: 183 100% 59%;
+    --secondary-foreground: 224 75% 29%;
     --muted: 0 0% 96%;
-    --muted-foreground: 130 10% 35%;
-    --accent: 75 95% 70%;
-    --accent-foreground: 130 14% 25%;
+    --muted-foreground: 224 25% 35%;
+    --accent: 183 100% 59%;
+    --accent-foreground: 224 75% 29%;
     --destructive: 0 70% 45%;
     --destructive-foreground: 0 0% 98%;
-    --border: 130 14% 90%;
-    --input: 130 14% 90%;
-    --ring: 130 14% 25%;
+    --border: 224 30% 90%;
+    --input: 224 30% 90%;
+    --ring: 224 75% 29%;
     --radius: 0.5rem;
   }
 }
@@ -115,30 +115,30 @@ html { scroll-behavior: smooth; }
 .btn-base:active { transform: translateY(1px); }
 
 .btn-primary {
-  background: #374837;
+  background: #12367F;
   color: #FFFFFF;
 }
-.btn-primary:hover { background: #2a3a2a; }
+.btn-primary:hover { background: #0d2862; }
 
 .btn-accent {
-  background: #DEFC6B;
-  color: #374837;
+  background: #2EF5FF;
+  color: #12367F;
 }
-.btn-accent:hover { background: #cdf04d; }
+.btn-accent:hover { background: #10dce5; }
 
 .btn-outline-dark {
   background: transparent;
-  color: #374837;
-  border-color: #374837;
+  color: #12367F;
+  border-color: #12367F;
 }
-.btn-outline-dark:hover { background: #374837; color: #FFFFFF; }
+.btn-outline-dark:hover { background: #12367F; color: #FFFFFF; }
 
 .btn-outline-light {
   background: transparent;
   color: #FFFFFF;
   border-color: rgba(255,255,255,0.7);
 }
-.btn-outline-light:hover { background: #FFFFFF; color: #374837; }
+.btn-outline-light:hover { background: #FFFFFF; color: #12367F; }
 
 /* Section padding */
 .section { padding: 6rem 1.5rem; }

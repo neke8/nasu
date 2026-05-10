@@ -33,15 +33,15 @@ const LegalPage = ({ doc }) => {
   };
 
   return (
-    <main className="bg-white text-[#374837]">
+    <main className="bg-white text-[#12367F]">
       <Navbar />
 
       {/* Hero */}
-      <section className="relative pt-28 md:pt-36 pb-20 md:pb-28 overflow-hidden" style={{ background: '#374837', color: '#FFFFFF' }}>
+      <section className="relative pt-28 md:pt-36 pb-20 md:pb-28 overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
         <div
           aria-hidden
           className="absolute -right-40 top-1/4 w-[55vw] max-w-[800px] aspect-square pointer-events-none opacity-[0.07] rounded-[45%]"
-          style={{ background: '#DEFC6B' }}
+          style={{ background: '#2EF5FF' }}
         />
         <div className="container-x px-6 relative">
           <h1
@@ -50,7 +50,7 @@ const LegalPage = ({ doc }) => {
           >
             <span className="text-white">{doc.brand}</span>
             <br />
-            <span className="inline-block px-3 py-1 rounded-md mt-3" style={{ background: '#DEFC6B', color: '#374837' }}>
+            <span className="inline-block px-3 py-1 rounded-md mt-3" style={{ background: '#2EF5FF', color: '#12367F' }}>
               {doc.title}
             </span>
           </h1>
@@ -67,8 +67,8 @@ const LegalPage = ({ doc }) => {
         <div className="container-x px-6 grid lg:grid-cols-12 gap-10 lg:gap-16">
           {/* Sidebar TOC */}
           <aside className="lg:col-span-4">
-            <div className="lg:sticky lg:top-28 rounded-3xl bg-[#F4F6F1] border border-[#374837]/10 p-6 md:p-8">
-              <p className="text-xs uppercase tracking-[0.25em] text-[#374837]/60 font-medium mb-6">
+            <div className="lg:sticky lg:top-28 rounded-3xl bg-[#F4F6F1] border border-[#12367F]/10 p-6 md:p-8">
+              <p className="text-xs uppercase tracking-[0.25em] text-[#12367F]/60 font-medium mb-6">
                 In this article
               </p>
               <nav className="space-y-1">
@@ -81,8 +81,8 @@ const LegalPage = ({ doc }) => {
                       onClick={(e) => onJump(e, s.id)}
                       className={`block px-3 py-2.5 rounded-lg text-sm md:text-[15px] transition-colors ${
                         isActive
-                          ? 'bg-[#DEFC6B] text-[#374837] font-semibold'
-                          : 'text-[#374837]/85 hover:bg-[#374837]/5'
+                          ? 'bg-[#2EF5FF] text-[#12367F] font-semibold'
+                          : 'text-[#12367F]/85 hover:bg-[#12367F]/5'
                       }`}
                     >
                       {i + 1}. {s.title}
@@ -98,12 +98,12 @@ const LegalPage = ({ doc }) => {
             {doc.sections.map((s, i) => (
               <section key={s.id} id={s.id} className="scroll-mt-32">
                 <h2
-                  className="font-display uppercase text-[#374837]"
+                  className="font-display uppercase text-[#12367F]"
                   style={{ fontSize: 'clamp(1.75rem, 3.5vw, 3rem)', lineHeight: 1 }}
                 >
                   {i + 1}. {s.title}
                 </h2>
-                <div className="mt-6 space-y-5 text-[#374837]/85 text-base md:text-lg leading-relaxed">
+                <div className="mt-6 space-y-5 text-[#12367F]/85 text-base md:text-lg leading-relaxed">
                   {s.body.map((p, j) => (
                     <p key={j}>{p}</p>
                   ))}

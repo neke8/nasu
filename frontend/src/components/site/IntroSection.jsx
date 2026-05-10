@@ -6,23 +6,23 @@ const IntroSection = () => {
     <section className="section" style={{ background: '#FFFFFF' }}>
       <div className="container-x grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
         <div className="lg:col-span-6">
-          <p className="text-xs md:text-sm uppercase tracking-[0.25em] font-medium text-[#374837]/60 mb-6">
+          <p className="text-xs md:text-sm uppercase tracking-[0.25em] font-medium text-[#12367F]/60 mb-6">
             360° Social Agency
           </p>
           <h2
-            className="font-display uppercase text-[#374837] text-balance"
+            className="font-display uppercase text-[#12367F] text-balance"
             style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
           >
             Fuelling brand growth through{' '}
-            <span style={{ background: '#DEFC6B' }} className="px-2 rounded-md">social-first</span>{' '}
+            <span style={{ background: '#2EF5FF' }} className="px-2 rounded-md">social-first</span>{' '}
             strategies that turns moments into results
           </h2>
         </div>
-        <div className="lg:col-span-6 lg:pt-4 space-y-5 text-[#374837]/85 text-base md:text-lg leading-relaxed">
+        <div className="lg:col-span-6 lg:pt-4 space-y-5 text-[#12367F]/85 text-base md:text-lg leading-relaxed">
           <p>
             You can’t guess your way to the top of the social ladder. That’s why we created
             Connect Agency, a leading influencer marketing agency in London. From{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#DEFC6B] hover:text-[#374837]">managing talent</a>{' '}
+            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#12367F]">managing talent</a>{' '}
             and crafting game-changing creator strategies to producing scroll-stopping content,
             we’ve got every angle covered.
           </p>
@@ -30,7 +30,7 @@ const IntroSection = () => {
             As a specialist influencer marketing agency, we deliver end-to-end influencer campaign
             strategy, from talent sourcing and creative planning to execution and reporting. Our
             dedicated{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#DEFC6B] hover:text-[#374837]">influencer talent management</a>{' '}
+            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#12367F]">influencer talent management</a>{' '}
             team connects brands with the right creators, ensuring campaigns are authentic,
             data-driven, and designed to drive real impact across platforms like Instagram, TikTok
             and YouTube.

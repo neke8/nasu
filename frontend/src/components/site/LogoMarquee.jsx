@@ -4,9 +4,9 @@ import { brandLogos } from '../../data/mock';
 const LogoMarquee = () => {
   const items = [...brandLogos, ...brandLogos];
   return (
-    <section className="py-14 md:py-20 border-y border-[#374837]/10 overflow-hidden" style={{ background: '#FFFFFF' }}>
+    <section className="py-14 md:py-20 border-y border-[#12367F]/10 overflow-hidden" style={{ background: '#FFFFFF' }}>
       <div className="container-x px-6 mb-8">
-        <p className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#374837]/60 font-medium">
+        <p className="text-xs md:text-sm uppercase tracking-[0.25em] text-[#12367F]/60 font-medium">
           Trusted by category-defining brands
         </p>
       </div>
@@ -18,7 +18,7 @@ const LogoMarquee = () => {
                 src={b.src}
                 alt={b.name}
                 className="h-full w-auto object-contain opacity-80 hover:opacity-100 transition-opacity"
-                style={{ filter: 'brightness(0) saturate(100%) invert(22%) sepia(11%) saturate(854%) hue-rotate(73deg) brightness(94%) contrast(85%)' }}
+                style={{ filter: 'brightness(0) saturate(100%) invert(15%) sepia(60%) saturate(2200%) hue-rotate(216deg) brightness(80%) contrast(95%)' }}
               />
             </div>
           ))}
