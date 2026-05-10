@@ -7,7 +7,7 @@ import LogoWatermark from '../components/site/LogoWatermark';
 
 const TOTAL_STEPS = 4;
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
+const API = BACKEND_URL ? `${BACKEND_URL}/api` : '/api';
 
 const TextField = ({ label, value, onChange, type = 'text', required }) => (
   <label className="block">

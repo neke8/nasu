@@ -10,19 +10,6 @@ import { services } from '../data/mock';
 
 const ServicesHero = () => (
   <section className="relative pt-32 md:pt-40 pb-20 md:pb-28 overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
-    {/* Decorative connect "C" shape */}
-    <div
-      aria-hidden
-      className="absolute -right-32 top-10 w-[60vw] max-w-[800px] aspect-square pointer-events-none opacity-[0.07]"
-      style={{
-        background: '#2EF5FF',
-        WebkitMaskImage:
-          'radial-gradient(circle at 30% 50%, transparent 35%, black 36%)',
-        maskImage:
-          'radial-gradient(circle at 30% 50%, transparent 35%, black 36%)',
-        borderRadius: '40%'
-      }}
-    />
     <LogoWatermark size={560} opacity={0.08} position="left" />
     <div className="container-x px-6 relative">
       <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-end">

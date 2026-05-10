@@ -1,11 +1,11 @@
 import React from 'react';
-import { ArrowUpRight, Linkedin } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import Navbar from '../components/site/Navbar';
 import Blog from '../components/site/Blog';
 import FooterCTA from '../components/site/FooterCTA';
 import Footer from '../components/site/Footer';
 import LogoWatermark from '../components/site/LogoWatermark';
-import { aboutHeroImages, stats, awards, whatWeDo, team } from '../data/mock';
+import { aboutHeroImages, stats, awards, whatWeDo } from '../data/mock';
 
 const Pill = ({ children, light }) => (
   <span
@@ -20,7 +20,7 @@ const AboutHero = () => (
   <section className="relative pt-28 md:pt-32 overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
     <LogoWatermark size={500} opacity={0.07} position="bottom-right" />
     <div className="container-x px-6 pt-12 md:pt-20 pb-16 md:pb-24 relative">
-      <div className="grid lg:grid-cols-12 gap-10 items-end">
+      <div className="grid lg:grid-cols-12 gap-10 items-start">
         <div className="lg:col-span-7">
           <Pill>Who we are</Pill>
           <h1
@@ -95,12 +95,9 @@ const LifeAtConnect = () => (
             fastest-growing social-first agency, taking brands and talent to the top with us. Come
             along to create a future you&apos;re obsessed with.
           </p>
-          <div className="pt-4 flex flex-wrap gap-3">
-            <a href="#team" className="btn-base btn-primary">
-              Join our team <ArrowUpRight className="h-4 w-4" />
-            </a>
-            <a href="#team" className="btn-base btn-accent">
-              Meet the rest of us <ArrowUpRight className="h-4 w-4" />
+          <div className="pt-4">
+            <a href="/contact" className="btn-base btn-accent">
+              Work with us <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>
         </div>
@@ -228,49 +225,6 @@ const WhatWeDo = () => (
   </section>
 );
 
-const Team = () => (
-  <section id="team" className="section" style={{ background: '#FFFFFF' }}>
-    <div className="container-x">
-      <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 md:mb-16">
-        <div>
-          <Pill>Our Team</Pill>
-          <h2
-            className="mt-8 font-display uppercase text-[#12367F] text-balance max-w-3xl"
-            style={{ fontSize: 'clamp(2.25rem, 5.5vw, 5rem)', lineHeight: 0.92 }}
-          >
-            Our people make us
-            <br />
-            <span style={{ background: '#2EF5FF' }} className="px-2 rounded-md">who we are</span>
-          </h2>
-        </div>
-      </div>
-
-      <div className="grid grid-cols-2 md:grid-cols-3 gap-5 md:gap-6">
-        {team.map((m) => (
-          <a key={m.name} href={m.linkedin} className="group block">
-            <div className="relative rounded-3xl overflow-hidden aspect-[3/4] bg-[#12367F]/10">
-              <img
-                src={m.image}
-                alt={m.name}
-                loading="lazy"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
-              />
-              <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#12367F]/85" />
-              <div className="absolute top-4 right-4 h-10 w-10 rounded-full bg-[#2EF5FF] text-[#12367F] grid place-items-center opacity-0 group-hover:opacity-100 transition-opacity">
-                <Linkedin className="h-5 w-5" />
-              </div>
-              <div className="absolute bottom-5 left-5 right-5 text-white">
-                <p className="font-display uppercase text-2xl md:text-3xl leading-none">{m.name}</p>
-                <p className="mt-1 text-sm md:text-base text-white/80">{m.role}</p>
-              </div>
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
-);
-
 const About = () => {
   return (
     <main className="bg-white text-[#12367F]">
@@ -280,7 +234,6 @@ const About = () => {
       <Stats />
       <Awards />
       <WhatWeDo />
-      <Team />
       <Blog />
       <FooterCTA />
       <Footer />

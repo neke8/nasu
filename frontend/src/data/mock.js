@@ -30,18 +30,52 @@ export const heroImages = [
   'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=80'
 ];
 
+const createLogoDataUri = ({
+  label,
+  width = 320,
+  height = 96,
+  background = 'transparent',
+  color = '#12367F',
+  fontSize = 46,
+  fontWeight = 800,
+  letterSpacing = 2,
+  radius = 18,
+  border = 'none',
+  extra = ''
+}) => {
+  const svg = `
+    <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none">
+      <rect width="${width}" height="${height}" rx="${radius}" fill="${background}" ${border !== 'none' ? `stroke="${border}" stroke-width="2"` : ''} />
+      ${extra}
+      <text
+        x="50%"
+        y="52%"
+        text-anchor="middle"
+        dominant-baseline="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="${fontSize}"
+        font-weight="${fontWeight}"
+        letter-spacing="${letterSpacing}"
+        fill="${color}"
+      >${label}</text>
+    </svg>
+  `.trim();
+
+  return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+};
+
 export const brandLogos = [
-  { name: 'Birds Eye', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20037/BIRDSEYE-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Suntory', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20040/SUNTORY-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'THR Ring', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/54126/THR-RING-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Co-op', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20049/COOP-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Live Nation', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20039/LIVE-NATION-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'GoPuff', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20038/GOPUFF-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Aldi', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20046/ALDI-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Riyadh Season', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/51834/RIYADH-SEASON-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'Nohrlund', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20052/NOHRLUND-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: '2K Games', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/20036/2K-GAMES-LOGO-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' },
-  { name: 'GEA', src: 'https://nasugroup.com/transforms/0cf06dd928b2bec22134fe4dd7dd4c1b/51833/GEA-GREY_6c0c164bd2b597ee32b68b8b5755bd2e.webp' }
+  { name: 'Birds Eye', src: createLogoDataUri({ label: 'Birds Eye', width: 280, color: '#004F9F', fontSize: 34, fontWeight: 700, letterSpacing: 1 }) },
+  { name: 'Suntory', src: createLogoDataUri({ label: 'SUNTORY', width: 300, color: '#1F4E96', fontSize: 36, fontWeight: 800, letterSpacing: 2 }) },
+  { name: 'THR Ring', src: createLogoDataUri({ label: 'THR RING', width: 320, color: '#12367F', fontSize: 34, fontWeight: 800, letterSpacing: 1 }) },
+  { name: 'Co-op', src: createLogoDataUri({ label: 'co-op', width: 240, color: '#00A7CE', fontSize: 42, fontWeight: 700, letterSpacing: 0 }) },
+  { name: 'Live Nation', src: createLogoDataUri({ label: 'LIVE NATION', width: 360, color: '#0B5FFF', fontSize: 34, fontWeight: 800, letterSpacing: 1 }) },
+  { name: 'GoPuff', src: createLogoDataUri({ label: 'goPuff', width: 260, color: '#13294B', fontSize: 38, fontWeight: 800, letterSpacing: 0 }) },
+  { name: 'Aldi', src: createLogoDataUri({ label: 'ALDI', width: 220, color: '#00539F', fontSize: 40, fontWeight: 900, letterSpacing: 1 }) },
+  { name: 'Riyadh Season', src: createLogoDataUri({ label: 'RIYADH SEASON', width: 420, color: '#2C2C7B', fontSize: 28, fontWeight: 800, letterSpacing: 1 }) },
+  { name: 'Nohrlund', src: createLogoDataUri({ label: 'NOHRLUND', width: 340, color: '#5B6268', fontSize: 32, fontWeight: 700, letterSpacing: 1 }) },
+  { name: '2K Games', src: createLogoDataUri({ label: '2K', width: 140, background: '#D71920', color: '#FFFFFF', fontSize: 52, fontWeight: 900, letterSpacing: 0, radius: 16 }) },
+  { name: 'GEA', src: createLogoDataUri({ label: 'GEA', width: 180, color: '#0066B3', fontSize: 42, fontWeight: 900, letterSpacing: 2 }) }
 ];
 
 export const services = [

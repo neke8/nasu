@@ -1,6 +1,8 @@
 from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
@@ -10,14 +12,29 @@ from typing import List, Optional, Literal
 import uuid
 from datetime import datetime, timezone
 
-
 ROOT_DIR = Path(__file__).parent
+PROJECT_ROOT = ROOT_DIR.parent
+FRONTEND_BUILD_DIR = PROJECT_ROOT / "frontend" / "build"
 load_dotenv(ROOT_DIR / '.env')
 
-# MongoDB connection
-mongo_url = os.environ['MONGO_URL']
-client = AsyncIOMotorClient(mongo_url)
-db = client[os.environ['DB_NAME']]
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
+
+
+def _get_database():
+    mongo_url = os.environ.get("MONGO_URL")
+    db_name = os.environ.get("DB_NAME")
+    if not mongo_url or not db_name:
+        logger.warning("MongoDB is not configured. API write/read routes will return 503 until MONGO_URL and DB_NAME are set.")
+        return None, None
+    mongo_client = AsyncIOMotorClient(mongo_url)
+    return mongo_client, mongo_client[db_name]
+
+
+client, db = _get_database()
 
 # Create the main app without a prefix
 app = FastAPI()
@@ -37,6 +54,12 @@ class StatusCheck(BaseModel):
 class StatusCheckCreate(BaseModel):
     client_name: str
 
+
+def require_database():
+    if db is None:
+        raise HTTPException(status_code=503, detail="Database is not configured")
+    return db
+
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
@@ -44,6 +67,7 @@ async def root():
 
 @api_router.post("/status", response_model=StatusCheck)
 async def create_status_check(input: StatusCheckCreate):
+    database = require_database()
     status_dict = input.model_dump()
     status_obj = StatusCheck(**status_dict)
     
@@ -51,13 +75,14 @@ async def create_status_check(input: StatusCheckCreate):
     doc = status_obj.model_dump()
     doc['timestamp'] = doc['timestamp'].isoformat()
     
-    _ = await db.status_checks.insert_one(doc)
+    _ = await database.status_checks.insert_one(doc)
     return status_obj
 
 @api_router.get("/status", response_model=List[StatusCheck])
 async def get_status_checks():
+    database = require_database()
     # Exclude MongoDB's _id field from the query results
-    status_checks = await db.status_checks.find({}, {"_id": 0}).to_list(1000)
+    status_checks = await database.status_checks.find({}, {"_id": 0}).to_list(1000)
     
     # Convert ISO string timestamps back to datetime objects
     for check in status_checks:
@@ -96,11 +121,12 @@ class Enquiry(EnquiryCreate):
 
 @api_router.post("/enquiries", response_model=Enquiry, status_code=201)
 async def create_enquiry(payload: EnquiryCreate):
+    database = require_database()
     obj = Enquiry(**payload.model_dump())
     doc = obj.model_dump()
     doc['createdAt'] = doc['createdAt'].isoformat()
     try:
-        await db.enquiries.insert_one(doc)
+        await database.enquiries.insert_one(doc)
     except Exception as e:
         logger.exception("Failed to insert enquiry")
         raise HTTPException(status_code=500, detail="Failed to save enquiry")
@@ -109,7 +135,8 @@ async def create_enquiry(payload: EnquiryCreate):
 
 @api_router.get("/enquiries", response_model=List[Enquiry])
 async def list_enquiries(limit: int = 100):
-    items = await db.enquiries.find({}, {"_id": 0}).sort("createdAt", -1).to_list(limit)
+    database = require_database()
+    items = await database.enquiries.find({}, {"_id": 0}).sort("createdAt", -1).to_list(limit)
     for it in items:
         if isinstance(it.get('createdAt'), str):
             try:
@@ -131,12 +158,28 @@ app.add_middleware(
 )
 
 # Configure logging
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
-)
-logger = logging.getLogger(__name__)
+@app.get("/health")
+async def healthcheck():
+    return {
+        "status": "ok",
+        "frontend_built": FRONTEND_BUILD_DIR.exists(),
+        "database_configured": db is not None,
+    }
+
+
+if FRONTEND_BUILD_DIR.exists():
+    assets_dir = FRONTEND_BUILD_DIR / "static"
+    if assets_dir.exists():
+        app.mount("/static", StaticFiles(directory=assets_dir), name="static")
+
+    @app.get("/{full_path:path}", include_in_schema=False)
+    async def serve_frontend(full_path: str):
+        requested_path = FRONTEND_BUILD_DIR / full_path
+        if full_path and requested_path.exists() and requested_path.is_file():
+            return FileResponse(requested_path)
+        return FileResponse(FRONTEND_BUILD_DIR / "index.html")
 
 @app.on_event("shutdown")
 async def shutdown_db_client():
-    client.close()
+    if client is not None:
+        client.close()
