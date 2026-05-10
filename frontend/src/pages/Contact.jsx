@@ -170,11 +170,11 @@ const Contact = () => {
 
               <div className="mt-10 space-y-4">
                 <a
-                  href="tel:+442081039952"
+                  href="tel:+447400376317"
                   className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl border-2 border-[#2EF5FF] text-[#2EF5FF] font-display uppercase tracking-wide text-lg md:text-xl hover:bg-[#2EF5FF] hover:text-[#12367F] transition-colors"
                 >
                   <Phone className="h-5 w-5" />
-                  +44 208 103 9952
+                  +44 7400 376317
                 </a>
                 <a
                   href="mailto:info@nasugroup.com"
