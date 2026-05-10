@@ -21,4 +21,4 @@ COPY --from=frontend-builder /app/frontend/build /app/frontend/build
 
 EXPOSE 8000
 
-CMD ["sh", "-c", "hypercorn backend.server:app --bind 0.0.0.0:${PORT:-8000} --bind [::]:${PORT:-8000}"]
+CMD ["sh", "-c", "uvicorn backend.server:app --host 0.0.0.0 --port ${PORT:-8000}"]
