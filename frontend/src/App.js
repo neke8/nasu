@@ -5,6 +5,7 @@ import Contact from './pages/Contact';
 import Services from './pages/Services';
 import About from './pages/About';
 import Offerings from './pages/Offerings';
+import BlogIndex from './pages/BlogIndex';
 
 function App() {
   return (
@@ -21,6 +22,9 @@ function App() {
           <Route path="/offerings" element={<Offerings />} />
           <Route path="/management/offerings" element={<Offerings />} />
           <Route path="/what-we-offer" element={<Offerings />} />
+          <Route path="/blog" element={<BlogIndex />} />
+          <Route path="/agency/blog" element={<BlogIndex />} />
+          <Route path="/management/blog" element={<BlogIndex />} />
           <Route path="/enquiry" element={<Contact />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>

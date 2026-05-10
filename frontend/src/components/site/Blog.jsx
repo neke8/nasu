@@ -20,7 +20,7 @@ const Blog = () => {
               from Connect
             </h2>
           </div>
-          <a href="#" className="btn-base btn-outline-dark self-start md:self-end">
+          <a href="/blog" className="btn-base btn-outline-dark self-start md:self-end">
             To the blog <ArrowUpRight className="h-4 w-4" />
           </a>
         </div>

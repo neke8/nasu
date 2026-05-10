@@ -19,7 +19,7 @@ export const navData = {
         { label: 'Services', href: '/agency/services' },
         { label: 'Our Work', href: '/#work' },
         { label: 'Platforms', href: '#' },
-        { label: 'Blog', href: '/#blog' }
+        { label: 'Blog', href: '/blog' }
       ]
     },
     {
@@ -243,12 +243,94 @@ export const blogPosts = [
   },
   {
     id: 'tiktok-trends',
-    category: 'Platforms',
+    category: 'YouTube',
     readTime: '4 mins read',
     title: 'TikTok Trends That Will Shape The Year Ahead',
     excerpt: 'A breakdown of the formats and creators leading the algorithm.',
     image: 'https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&q=80'
+  },
+  {
+    id: 'protecting-creator-time',
+    category: 'Creator Economy',
+    readTime: '4 mins read',
+    title: 'Protecting Creator Time: The Value of Influencer Management',
+    excerpt: 'The right team saves you time and transforms how you work.',
+    image: 'https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?w=1200&q=80'
+  },
+  {
+    id: 'creator-burnout',
+    category: 'Creator Advice',
+    readTime: '4 mins read',
+    title: 'Creator Burnout: Sustainable Growth Beyond Virality',
+    excerpt: 'The pressure to stay relevant is a lot. This is how you manage it.',
+    image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&q=80'
+  },
+  {
+    id: 'foundations-creator-success',
+    category: 'Creator Advice',
+    readTime: '5 mins read',
+    title: 'Building Strong Foundations For Creator Success: Why You Need Talent Management',
+    excerpt: 'If you\u2019re asking, "do I need a talent manager?", this is for you.',
+    image: 'https://images.unsplash.com/photo-1573497019418-b400bb3ab074?w=1200&q=80'
+  },
+  {
+    id: 'vr-influencers',
+    category: 'Creator Economy',
+    readTime: '5 mins read',
+    title: 'Virtual Reality Influencers: The Future Of Experiential Marketing',
+    excerpt: 'The future of experiential marketing has arrived: VR influencers.',
+    image: 'https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?w=1200&q=80'
+  },
+  {
+    id: 'personal-branding',
+    category: 'Personal Branding',
+    readTime: '6 mins read',
+    title: 'Personal Branding 101: Standing Out In A Crowded Feed',
+    excerpt: 'How to build a personal brand that customers and creators recognise.',
+    image: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?w=1200&q=80'
+  },
+  {
+    id: 'gen-zalpha',
+    category: 'Gen Zalpha',
+    readTime: '4 mins read',
+    title: 'Marketing To Gen Zalpha: What Brands Need To Know',
+    excerpt: 'Meet the next generation reshaping content and commerce.',
+    image: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=1200&q=80'
+  },
+  {
+    id: 'community-engagement',
+    category: 'Community & Engagement',
+    readTime: '5 mins read',
+    title: 'Beyond Followers: Building Real Community Around Your Brand',
+    excerpt: 'Why community wins where reach falls short.',
+    image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80'
+  },
+  {
+    id: 'youtube-shorts',
+    category: 'YouTube',
+    readTime: '3 mins read',
+    title: 'YouTube Shorts Strategy: From Snackable To Subscribable',
+    excerpt: 'Tactics to convert short-form viewers into long-form subs.',
+    image: 'https://images.unsplash.com/photo-1611605698335-8b1569810432?w=1200&q=80'
+  },
+  {
+    id: 'personal-brand-creators',
+    category: 'Personal Branding',
+    readTime: '4 mins read',
+    title: 'Why Every Creator Needs A Personal Brand Playbook',
+    excerpt: 'A clear playbook is what separates hobbyists from full-time creators.',
+    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80'
   }
+];
+
+export const blogCategories = [
+  'All',
+  'Personal Branding',
+  'Gen Zalpha',
+  'Community & Engagement',
+  'Creator Economy',
+  'Creator Advice',
+  'YouTube'
 ];
 
 export const footerLinks = {
