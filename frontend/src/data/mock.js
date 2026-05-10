@@ -6,6 +6,7 @@ export const navData = {
     {
       label: 'Connect Management',
       items: [
+        { label: 'About', href: '/about' },
         { label: 'Talent', href: '#' },
         { label: 'Roster', href: '#' },
         { label: 'Sign Up', href: '#' }
@@ -256,3 +257,98 @@ export const footerLinks = {
   explore: ['About', 'Careers', 'Contact', 'Press'],
   social: ['Instagram', 'TikTok', 'YouTube', 'LinkedIn']
 };
+
+// About / Team data
+export const aboutHeroImages = [
+  'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80',
+  'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=600&q=80',
+  'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=80',
+  'https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=600&q=80',
+  'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80',
+  'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80',
+  'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600&q=80',
+  'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=80',
+  'https://images.unsplash.com/photo-1521119989659-a83eee488004?w=600&q=80',
+  'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=600&q=80',
+  'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=600&q=80',
+  'https://images.unsplash.com/photo-1463453091185-61582044d556?w=600&q=80'
+];
+
+export const stats = [
+  { label: 'Talent Roster', value: '160+', body: "We represent over 160 of the world\u2019s most relevant social-first content creators." },
+  { label: 'Monthly Views', value: '3.3B', body: 'Our talent roster amasses 3.3 billion monthly views across all social platforms.' },
+  { label: 'Brand Campaigns', value: '5000+', body: "Since 2020, we\u2019ve successfully run over 5000 campaigns for brands and agencies." },
+  { label: 'Brands & Clients', value: '1000+', body: "We\u2019ve worked with over 1000 brands, including Amazon, Google, and Netflix." }
+];
+
+export const awards = [
+  { name: 'Campaign \u2014 Best Places to Work 2025', tag: 'Campaign' },
+  { name: 'Culture 100 \u2014 UK\u2019s Greatest Companies to Work For', tag: 'Culture 100' },
+  { name: 'Campaign \u2014 Best Places to Work 2025', tag: 'Campaign' },
+  { name: 'Culture 100 \u2014 UK\u2019s Greatest Companies to Work For', tag: 'Culture 100' },
+  { name: 'The Drum \u2014 Agency of the Year 2024', tag: 'The Drum' },
+  { name: 'Campaign \u2014 Best Places to Work 2025', tag: 'Campaign' },
+  { name: 'Culture 100 \u2014 UK\u2019s Greatest Companies to Work For', tag: 'Culture 100' }
+];
+
+export const whatWeDo = [
+  {
+    title: 'Serving success for social-first talent',
+    image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&q=80',
+    body: [
+      'Design a future around your passion. We\u2019re a full-service talent management and micro-influencer agency providing support for creators and micro-creators to earn a living off the back of their own brilliance.',
+      'From personalised management to brand partnerships, content strategy and career development, you get a driven, agile team supporting your growth. We\u2019ve helped our creators get life-changing gigs with brands like Disney, ASOS, Sony, Paramount, L\u2019Oreal and more.',
+      'We know all about the struggles on the way to the top, too. So we offer mental health and financial support, and operate an \u201calways-open\u201d door policy.'
+    ],
+    cta: { label: 'View our talent', href: '#' }
+  },
+  {
+    title: 'Giving brands the tools to amplify it all',
+    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80',
+    body: [
+      'Forget what you know about marketing. Today, brands grow at the core of creator culture and we\u2019re exploiting that. In a big way.',
+      'At Connect, we craft game-changing, social-first strategies and scroll-stopping content. We began as a talent agency, so we\u2019ve got unmatched insights into what works \u2014 to shape our strategies and keep your brands ahead of the curve.',
+      'With a diverse roster of talent \u2014 from athletes to comedians and beyond \u2014 we\u2019ve got a creator for almost every brief. So, whatever your goals, we\u2019ve got every angle covered. Just call us your all-in-one social powerhouse.'
+    ],
+    cta: { label: 'View our work', href: '/#work' }
+  }
+];
+
+export const team = [
+  {
+    name: 'Benjy Leslie',
+    role: 'Founder & CEO',
+    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=900&q=80',
+    linkedin: '#'
+  },
+  {
+    name: 'Ben Rosen',
+    role: 'Head of Talent',
+    image: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=900&q=80',
+    linkedin: '#'
+  },
+  {
+    name: 'Jordan Levy',
+    role: 'Business Development Director',
+    image: 'https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=900&q=80',
+    linkedin: '#'
+  },
+  {
+    name: 'Josh Saffer',
+    role: 'Head of New Business',
+    image: 'https://images.unsplash.com/photo-1463453091185-61582044d556?w=900&q=80',
+    linkedin: '#'
+  },
+  {
+    name: 'Elisha Kramer',
+    role: 'Brand & Talent Director',
+    image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=900&q=80',
+    linkedin: '#'
+  },
+  {
+    name: 'Oliver Segall',
+    role: 'Business Director',
+    image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=900&q=80',
+    linkedin: '#'
+  }
+];
