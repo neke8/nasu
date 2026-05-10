@@ -3,6 +3,7 @@ import axios from 'axios';
 import { ArrowRight, ArrowLeft, Phone, Mail, Check, Loader2 } from 'lucide-react';
 import Navbar from '../components/site/Navbar';
 import Footer from '../components/site/Footer';
+import LogoWatermark from '../components/site/LogoWatermark';
 
 const TOTAL_STEPS = 4;
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
@@ -149,6 +150,7 @@ const Contact = () => {
           backgroundImage: 'radial-gradient(#2EF5FF 1.5px, transparent 1.5px)',
           backgroundSize: '28px 28px'
         }} />
+        <LogoWatermark size={500} opacity={0.07} position="bottom-right" />
 
         <div className="container-x px-6 relative">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-16">

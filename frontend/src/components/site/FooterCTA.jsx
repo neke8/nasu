@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
+import LogoWatermark from './LogoWatermark';
 
 const FooterCTA = () => {
   return (
@@ -7,6 +8,7 @@ const FooterCTA = () => {
       <div className="absolute inset-0 pointer-events-none opacity-[0.06]" style={{
         backgroundImage: 'radial-gradient(#2EF5FF 1px, transparent 1px)', backgroundSize: '22px 22px'
       }} />
+      <LogoWatermark size={560} opacity={0.07} position="bottom-right" />
       <div className="container-x relative">
         <div className="flex items-center gap-3 mb-6">
           <span className="h-2 w-2 rounded-full" style={{ background: '#2EF5FF' }} />

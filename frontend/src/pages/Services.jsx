@@ -5,6 +5,7 @@ import LogoMarquee from '../components/site/LogoMarquee';
 import Blog from '../components/site/Blog';
 import FooterCTA from '../components/site/FooterCTA';
 import Footer from '../components/site/Footer';
+import LogoWatermark from '../components/site/LogoWatermark';
 import { services } from '../data/mock';
 
 const ServicesHero = () => (
@@ -22,6 +23,7 @@ const ServicesHero = () => (
         borderRadius: '40%'
       }}
     />
+    <LogoWatermark size={560} opacity={0.08} position="left" />
     <div className="container-x px-6 relative">
       <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-end">
         <div className="lg:col-span-7">

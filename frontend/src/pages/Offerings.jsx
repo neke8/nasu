@@ -4,6 +4,7 @@ import Navbar from '../components/site/Navbar';
 import Blog from '../components/site/Blog';
 import FooterCTA from '../components/site/FooterCTA';
 import Footer from '../components/site/Footer';
+import LogoWatermark from '../components/site/LogoWatermark';
 import { offerings } from '../data/mock';
 
 const Pill = ({ children, dark }) => (
@@ -23,6 +24,7 @@ const OfferingsHero = () => (
       className="absolute -right-40 top-1/4 w-[55vw] max-w-[800px] aspect-square pointer-events-none opacity-[0.07] rounded-[45%]"
       style={{ background: '#2EF5FF' }}
     />
+    <LogoWatermark size={520} opacity={0.07} position="left" />
     <div className="container-x px-6 pt-12 md:pt-20 pb-20 md:pb-28 relative">
       <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-end">
         <div className="lg:col-span-7">

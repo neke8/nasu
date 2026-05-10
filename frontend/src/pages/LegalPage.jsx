@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import Navbar from '../components/site/Navbar';
 import FooterCTA from '../components/site/FooterCTA';
 import Footer from '../components/site/Footer';
+import LogoWatermark from '../components/site/LogoWatermark';
 
 const LegalPage = ({ doc }) => {
   const [active, setActive] = useState(doc.sections[0].id);
@@ -43,6 +44,7 @@ const LegalPage = ({ doc }) => {
           className="absolute -right-40 top-1/4 w-[55vw] max-w-[800px] aspect-square pointer-events-none opacity-[0.07] rounded-[45%]"
           style={{ background: '#2EF5FF' }}
         />
+        <LogoWatermark size={460} opacity={0.07} position="left" />
         <div className="container-x px-6 relative">
           <h1
             className="font-display uppercase text-balance"

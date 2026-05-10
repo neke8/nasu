@@ -4,6 +4,7 @@ import Navbar from '../components/site/Navbar';
 import Blog from '../components/site/Blog';
 import FooterCTA from '../components/site/FooterCTA';
 import Footer from '../components/site/Footer';
+import LogoWatermark from '../components/site/LogoWatermark';
 import { aboutHeroImages, stats, awards, whatWeDo, team } from '../data/mock';
 
 const Pill = ({ children, light }) => (
@@ -17,6 +18,7 @@ const Pill = ({ children, light }) => (
 
 const AboutHero = () => (
   <section className="relative pt-28 md:pt-32 overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
+    <LogoWatermark size={500} opacity={0.07} position="bottom-right" />
     <div className="container-x px-6 pt-12 md:pt-20 pb-16 md:pb-24 relative">
       <div className="grid lg:grid-cols-12 gap-10 items-end">
         <div className="lg:col-span-7">
@@ -150,6 +152,7 @@ const Awards = () => {
         backgroundImage: 'radial-gradient(#2EF5FF 1.5px, transparent 1.5px)',
         backgroundSize: '28px 28px'
       }} />
+      <LogoWatermark size={480} opacity={0.06} position="left" />
       <div className="container-x relative">
         <div className="text-center">
           <Pill>Our Company Awards</Pill>

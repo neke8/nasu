@@ -1,14 +1,16 @@
 import React, { useState } from 'react';
 import { ArrowUpRight, Plus, Minus } from 'lucide-react';
 import { services } from '../../data/mock';
+import LogoWatermark from './LogoWatermark';
 
 const Services = () => {
   const [openId, setOpenId] = useState(services[0].id);
   const active = services.find((s) => s.id === openId) || services[0];
 
   return (
-    <section id="services" className="section" style={{ background: '#12367F', color: '#FFFFFF' }}>
-      <div className="container-x">
+    <section id="services" className="section relative overflow-hidden" style={{ background: '#12367F', color: '#FFFFFF' }}>
+      <LogoWatermark size={620} opacity={0.06} position="right" />
+      <div className="container-x relative">
         <div className="flex items-center gap-3 mb-6">
           <span className="h-2 w-2 rounded-full" style={{ background: '#2EF5FF' }} />
           <span className="text-xs md:text-sm uppercase tracking-[0.25em] font-medium text-white/70">
