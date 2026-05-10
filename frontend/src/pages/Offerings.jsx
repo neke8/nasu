@@ -56,7 +56,7 @@ const OfferingsHero = () => (
             you&apos;re free to make your mark in front of an ever-growing audience.
           </p>
           <div className="pt-2">
-            <a href="/enquiry" className="btn-base btn-accent">
+            <a href="/contact" className="btn-base btn-accent">
               Enquire Now <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>

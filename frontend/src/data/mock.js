@@ -7,30 +7,19 @@ export const navData = {
       label: 'Nasu Management',
       items: [
         { label: 'About', href: '/about' },
-        { label: 'What We Offer', href: '/what-we-offer' },
-        { label: 'Talent', href: '#' },
-        { label: 'Roster', href: '#' },
-        { label: 'Sign Up', href: '#' }
+        { label: 'What We Offer', href: '/what-we-offer' }
       ]
     },
     {
       label: 'Nasu Agency',
       items: [
-        { label: 'Services', href: '/agency/services' },
-        { label: 'Our Work', href: '/#work' },
-        { label: 'Platforms', href: '#' },
+        { label: 'Services', href: '/services' },
+        { label: 'Our Work', href: '/work' },
         { label: 'Blog', href: '/blog' }
-      ]
-    },
-    {
-      label: 'Nasu Academy',
-      items: [
-        { label: 'Courses', href: '#' },
-        { label: 'Mentorship', href: '#' }
       ]
     }
   ],
-  cta: { label: 'Book a strategy session', href: '/enquiry' }
+  cta: { label: 'Book a strategy session', href: '/contact' }
 };
 
 export const heroImages = [
@@ -334,11 +323,27 @@ export const blogCategories = [
 ];
 
 export const footerLinks = {
-  management: ['Talent', 'Roster', 'Sign up', 'Brands'],
-  agency: ['Services', 'Work', 'Blog', 'Platforms'],
-  academy: ['Courses', 'Mentorship', 'Resources'],
-  explore: ['About', 'Careers', 'Contact', 'Press'],
-  social: ['Instagram', 'TikTok', 'YouTube', 'LinkedIn']
+  management: {
+    label: 'Nasu Management',
+    items: [
+      { label: 'About', href: '/about' },
+      { label: 'What We Offer', href: '/what-we-offer' }
+    ]
+  },
+  agency: {
+    label: 'Nasu Agency',
+    items: [
+      { label: 'Services', href: '/services' },
+      { label: 'Work', href: '/work' },
+      { label: 'Blog', href: '/blog' }
+    ]
+  },
+  explore: {
+    label: 'Explore',
+    items: [
+      { label: 'Contact', href: '/contact' }
+    ]
+  }
 };
 
 export const offerings = [

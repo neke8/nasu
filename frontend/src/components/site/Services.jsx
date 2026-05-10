@@ -79,7 +79,7 @@ const Services = () => {
                           {s.body}
                         </p>
                         <a
-                          href="#contact"
+                          href="/contact"
                           className="mt-5 inline-flex items-center gap-2 text-[#2EF5FF] hover:translate-x-1 transition-transform"
                         >
                           Learn more <ArrowUpRight className="h-4 w-4" />

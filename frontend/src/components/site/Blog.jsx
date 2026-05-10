@@ -26,8 +26,8 @@ const Blog = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {blogPosts.map((p) => (
-            <a key={p.id} href="#" className="work-card group block">
+          {blogPosts.slice(0, 3).map((p) => (
+            <div key={p.id} className="work-card group block cursor-default">
               <div className="relative rounded-3xl overflow-hidden aspect-[4/3] bg-[#12367F]/10">
                 <img src={p.image} alt={p.title} loading="lazy" className="work-img absolute inset-0 w-full h-full object-cover" />
                 <span className="absolute top-4 left-4 text-xs uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 text-[#12367F] font-medium">
@@ -38,11 +38,8 @@ const Blog = () => {
                 <p className="text-xs uppercase tracking-wider text-[#12367F]/60">{p.readTime}</p>
                 <p className="mt-2 font-display uppercase text-[#12367F] text-2xl md:text-3xl leading-none">{p.title}</p>
                 <p className="mt-3 text-[#12367F]/75 text-sm leading-relaxed">{p.excerpt}</p>
-                <span className="mt-4 inline-flex items-center gap-1 text-[#12367F] font-medium group-hover:gap-2 transition-all">
-                  Read article <ArrowUpRight className="h-4 w-4" />
-                </span>
               </div>
-            </a>
+            </div>
           ))}
         </div>
       </div>

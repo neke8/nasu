@@ -51,15 +51,15 @@ const ServicesHero = () => (
           </p>
           <p>
             That expertise extends beyond managed talent. Through{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#2EF5FF]">
+            <span className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF]">
               Nasu Academy
-            </a>
+            </span>
             , we support and scale high-potential micro-creators, giving brands access to authentic
             voices alongside established talent. No middlemen. No fuss. Just the data, agility, and
             creative firepower that keep your brand ahead of the curve.
           </p>
           <div className="pt-4 flex flex-wrap gap-3">
-            <a href="/enquiry" className="btn-base btn-accent">
+            <a href="/contact" className="btn-base btn-accent">
               Book a strategy session <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>
@@ -126,7 +126,7 @@ const ServiceRow = ({ service, index }) => {
             ))}
           </div>
           <div className="mt-8">
-            <a href="/enquiry" className="btn-base btn-accent">
+            <a href="/contact" className="btn-base btn-accent">
               Explore {service.title} <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>

@@ -59,9 +59,8 @@ const Filters = ({ active, onChange }) => (
 );
 
 const BlogCard = ({ post }) => (
-  <a
-    href="#"
-    className="work-card group relative block rounded-3xl overflow-hidden bg-[#0f1410]"
+  <div
+    className="work-card group relative block rounded-3xl overflow-hidden bg-[#0f1410] cursor-default"
     style={{ aspectRatio: '4 / 5' }}
   >
     <img
@@ -98,7 +97,7 @@ const BlogCard = ({ post }) => (
     >
       <ArrowUpRight className="h-5 w-5 md:h-6 md:w-6" />
     </div>
-  </a>
+  </div>
 );
 
 const Blog = () => {

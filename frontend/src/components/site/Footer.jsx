@@ -32,22 +32,22 @@ const Footer = () => {
               scroll-stopping content, we offer end-to-end influencer marketing services UK brands
               trust.
             </p>
-            <a href="/enquiry" className="btn-base btn-primary mt-6">
+            <a href="/contact" className="btn-base btn-primary mt-6">
               Book a free strategy session
             </a>
           </div>
 
-          <div className="lg:col-span-7 grid grid-cols-2 md:grid-cols-5 gap-8 text-sm">
-            {Object.entries(footerLinks).map(([key, items]) => (
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm">
+            {Object.entries(footerLinks).map(([key, group]) => (
               <div key={key}>
                 <p className="font-semibold uppercase tracking-wider text-xs text-[#12367F]/60 mb-4">
-                  {key === 'management' ? 'Nasu Management' : key === 'agency' ? 'Nasu Agency' : key === 'academy' ? 'Nasu Academy' : key === 'explore' ? 'Explore' : 'Follow us'}
+                  {group.label}
                 </p>
                 <ul className="space-y-3">
-                  {items.map((i) => (
-                    <li key={i}>
-                      <a href="#" className="text-[#12367F] hover:text-[#12367F]/60 transition-colors">
-                        {i}
+                  {group.items.map((i) => (
+                    <li key={i.label}>
+                      <a href={i.href} className="text-[#12367F] hover:text-[#12367F]/60 transition-colors">
+                        {i.label}
                       </a>
                     </li>
                   ))}
@@ -60,7 +60,7 @@ const Footer = () => {
         <div className="mt-14 pt-8 border-t border-[#12367F]/15 flex flex-col md:flex-row gap-6 items-start md:items-center justify-between text-sm">
           <p className="text-[#12367F]/70">© 2026 Nasu Group. All rights reserved.</p>
           <div className="flex flex-wrap gap-6 text-[#12367F]/80">
-            <a href="/terms-conditions" className="hover:text-[#12367F]">Terms & Conditions</a>
+            <a href="/terms-of-service" className="hover:text-[#12367F]">Terms & Conditions</a>
             <a href="/privacy-policy" className="hover:text-[#12367F]">Privacy Policy</a>
             <a href="/cookie-policy" className="hover:text-[#12367F]">Cookie Policy</a>
           </div>

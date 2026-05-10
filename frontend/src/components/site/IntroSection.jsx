@@ -22,7 +22,7 @@ const IntroSection = () => {
           <p>
             You can’t guess your way to the top of the social ladder. That’s why we created
             Nasu Agency, a leading influencer marketing agency in London. From{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#12367F]">managing talent</a>{' '}
+            <span className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF]">managing talent</span>{' '}
             and crafting game-changing creator strategies to producing scroll-stopping content,
             we’ve got every angle covered.
           </p>
@@ -30,7 +30,7 @@ const IntroSection = () => {
             As a specialist influencer marketing agency, we deliver end-to-end influencer campaign
             strategy, from talent sourcing and creative planning to execution and reporting. Our
             dedicated{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#12367F]">influencer talent management</a>{' '}
+            <span className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF]">influencer talent management</span>{' '}
             team connects brands with the right creators, ensuring campaigns are authentic,
             data-driven, and designed to drive real impact across platforms like Instagram, TikTok
             and YouTube.
@@ -41,10 +41,10 @@ const IntroSection = () => {
             we’re considered a standout influencer marketing agency in the UK.
           </p>
           <div className="pt-4 flex flex-wrap gap-3">
-            <a href="#services" className="btn-base btn-primary">
+            <a href="/services" className="btn-base btn-primary">
               Explore our services <ArrowUpRight className="h-4 w-4" />
             </a>
-            <a href="/enquiry" className="btn-base btn-outline-dark">
+            <a href="/contact" className="btn-base btn-outline-dark">
               Book a free strategy session <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>

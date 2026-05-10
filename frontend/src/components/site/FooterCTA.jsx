@@ -25,10 +25,10 @@ const FooterCTA = () => {
           trust. Book a free strategy session to unlock the full potential of your next campaign.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <a href="/enquiry" className="btn-base btn-accent">
+          <a href="/contact" className="btn-base btn-accent">
             Book a free strategy session <ArrowUpRight className="h-4 w-4" />
           </a>
-          <a href="#services" className="btn-base btn-outline-light">
+          <a href="/services" className="btn-base btn-outline-light">
             Explore our services <ArrowUpRight className="h-4 w-4" />
           </a>
         </div>

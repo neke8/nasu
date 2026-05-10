@@ -26,10 +26,10 @@ const Hero = () => {
         </h1>
 
         <div className="mt-10 flex flex-wrap gap-3">
-          <a href="/agency/services" className="btn-base btn-primary">
+          <a href="/services" className="btn-base btn-primary">
             Explore our services <ArrowUpRight className="h-4 w-4" />
           </a>
-          <a href="/enquiry" className="btn-base btn-outline-dark">
+          <a href="/contact" className="btn-base btn-outline-dark">
             Book a free strategy session <ArrowUpRight className="h-4 w-4" />
           </a>
         </div>

@@ -22,14 +22,14 @@ const OurWork = () => {
               <span style={{ background: '#2EF5FF' }} className="px-2 rounded-md">killing it</span> on social
             </h2>
           </div>
-          <a href="#" className="btn-base btn-outline-dark self-start md:self-end">
+          <a href="/work" className="btn-base btn-outline-dark self-start md:self-end">
             View all work <ArrowUpRight className="h-4 w-4" />
           </a>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {work.map((w) => (
-            <a key={w.id} href="#" className="work-card group block">
+            <div key={w.id} className="work-card group block cursor-default">
               <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-[#12367F]/10">
                 <img
                   src={w.image}
@@ -64,7 +64,7 @@ const OurWork = () => {
                   ))}
                 </div>
               </div>
-            </a>
+            </div>
           ))}
         </div>
       </div>
