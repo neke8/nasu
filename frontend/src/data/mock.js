@@ -14,10 +14,10 @@ export const navData = {
     {
       label: 'Connect Agency',
       items: [
-        { label: 'Services', href: '#services' },
-        { label: 'Our Work', href: '#work' },
+        { label: 'Services', href: '/agency/services' },
+        { label: 'Our Work', href: '/#work' },
         { label: 'Platforms', href: '#' },
-        { label: 'Blog', href: '#blog' }
+        { label: 'Blog', href: '/#blog' }
       ]
     },
     {
@@ -58,31 +58,51 @@ export const services = [
     id: 'creator-360',
     title: 'Creator 360',
     image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80',
-    body: 'Capitalise on the power of authentic human connections. People are more likely to buy when they hear from the creators they already trust and follow. We deliver end-to-end management of social-first marketing using exclusive data from globally recognised creators \u2014 generating brand awareness, conversions and even advocacy.'
+    body: 'Capitalise on the power of authentic human connections. People are more likely to buy when they hear from the creators they already trust and follow. We deliver end-to-end management of social-first marketing using exclusive data from globally recognised creators \u2014 generating brand awareness, conversions and even advocacy.',
+    detail: [
+      'Capture attention in a loud space through full-funnel social strategies, powered by creators. Whatever your goal \u2014 from brand awareness to revenue growth \u2014 Connect is the all-in-one social powerhouse to get you there. We launch campaigns with some of the world\u2019s most influential creators.',
+      'This gives us real-time learnings to shape our strategies, avoid inflated fees, and keep your brand ahead of the competition. From one-off launches to long-term retainers, creators are your in-way to culture, helping you build authentic, lasting connections with your audience.'
+    ]
   },
   {
     id: 'community-seeding',
     title: 'Community Seeding',
     image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80',
-    body: 'More than just gifting, this is your ticket to connect to storytellers in your niche \u2014 at scale. We strategically seed your product to fans of your brand, targeting nano creators with highly engaged audiences. The outcome: Guaranteed UGC and social media\u2019s most trusted peer-to-peer recommendations.'
+    body: 'More than just gifting, this is your ticket to connect to storytellers in your niche \u2014 at scale. We strategically seed your product to fans of your brand, targeting nano creators with highly engaged audiences. The outcome: Guaranteed UGC and social media\u2019s most trusted peer-to-peer recommendations.',
+    detail: [
+      'Insert your brand naturally into the conversation and stay relevant. We strategically seed your product to fans of your brand, targeting nano creators with engaged audiences.',
+      'Community seeding has fast become the go-to strategy for UGC and social\u2019s most trusted peer-to-peer recommendations. We nurture your brand\u2019s growth consistently and organically by connecting with storytellers in your niche. Every interaction is authentic. Every touchpoint is valuable.'
+    ]
   },
   {
     id: 'paid-media',
     title: 'Paid Media',
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80',
-    body: 'Capitalise on high-performance social content. We amplify your creator campaigns using paid spend to build awareness and drive action. Your content has never worked so hard. And your ROI has never looked so good.'
+    body: 'Capitalise on high-performance social content. We amplify your creator campaigns using paid spend to build awareness and drive action. Your content has never worked so hard. And your ROI has never looked so good.',
+    detail: [
+      'Stop throwing money at paid media that doesn\u2019t perform. Get in on the secret everyone else seems to know: Paid media is game-changing. At Connect, we manage your budget to amplify high-performing content.',
+      'That starts with a fractional budget to test bidding strategies, content and targeting for a pulse check before ramping things up. It ends with hitting your goals, whether that be awareness or conversions.'
+    ]
   },
   {
     id: 'social-media-management',
     title: 'Social Media Management',
     image: 'https://images.unsplash.com/photo-1432888622747-4eb9a8f2c293?w=1200&q=80',
-    body: 'Best-in-class videographers, editors, strategists, graphic designers and community managers aren\u2019t always in the budget. So, swap in-house hires for a social-first agency and plug a whole team of experts into your strategy.'
+    body: 'Best-in-class videographers, editors, strategists, graphic designers and community managers aren\u2019t always in the budget. So, swap in-house hires for a social-first agency and plug a whole team of experts into your strategy.',
+    detail: [
+      'Tried social media marketing and got the scars to prove it? You just haven\u2019t found your people yet. We can take over full management of your socials, including strategy, content creation, community engagement, and reporting. This is the cost-effective way to plug the gaps in your in-house resources.',
+      'We believe in data-led strategies over vanity metrics. Proaction over letting the competition lead. We analyse past campaigns to help us hit your goals, turning social into one of your biggest revenue drivers. Finally unlock the capacity to put your ideas into action, and see what happens when data and creative come together. We\u2019re talking revenue, not just likes.'
+    ]
   },
   {
     id: 'content-production',
     title: 'Content Production',
     image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1200&q=80',
-    body: 'From HIFI YouTube clips to snappy LOFI TikToks, get platform-specific social content that keeps you top-of-mind for your audience. From ideation to production and post-production, we cover all bases, with the consistency you need to grow your brand.'
+    body: 'From HIFI YouTube clips to snappy LOFI TikToks, get platform-specific social content that keeps you top-of-mind for your audience. From ideation to production and post-production, we cover all bases, with the consistency you need to grow your brand.',
+    detail: [
+      'Creating high-quality content that resonates isn\u2019t as simple as it sounds. Ideas can fall flat without the right talent, time and equipment. But we\u2019ve found the winning formula, so leave it to us. We usually focus on long-form YouTube videos that we can cut down into platform-specific clips that perform.',
+      'Partner with Connect for content that keeps up with the speed of social. Let your competitors wonder why you\u2019re the brand everyone\u2019s talking about.'
+    ]
   }
 ];
 
