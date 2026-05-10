@@ -6,10 +6,11 @@ Tests the POST /api/enquiries and GET /api/enquiries endpoints
 
 import requests
 import json
+import os
 from datetime import datetime
 
-# Base URL from frontend/.env
-BASE_URL = "https://agency-portal-copy-1.preview.emergentagent.com/api"
+# Base URL can be overridden for preview/staging environments.
+BASE_URL = os.environ.get("BASE_URL", "http://localhost:8001/api")
 
 def print_test_header(test_num, description):
     print(f"\n{'='*80}")
