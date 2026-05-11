@@ -30,59 +30,20 @@ export const heroImages = [
   'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=80'
 ];
 
-const createLogoDataUri = ({
-  label,
-  width = 320,
-  height = 96,
-  background = 'transparent',
-  color = '#12367F',
-  fontSize = 46,
-  fontWeight = 800,
-  letterSpacing = 2,
-  radius = 18,
-  border = 'none',
-  extra = ''
-}) => {
-  const svg = `
-    <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none">
-      <rect width="${width}" height="${height}" rx="${radius}" fill="${background}" ${border !== 'none' ? `stroke="${border}" stroke-width="2"` : ''} />
-      ${extra}
-      <text
-        x="50%"
-        y="52%"
-        text-anchor="middle"
-        dominant-baseline="middle"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="${fontSize}"
-        font-weight="${fontWeight}"
-        letter-spacing="${letterSpacing}"
-        fill="${color}"
-      >${label}</text>
-    </svg>
-  `.trim();
-
-  return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
-};
-
 export const brandLogos = [
-  { name: 'Birds Eye', src: createLogoDataUri({ label: 'Birds Eye', width: 280, color: '#004F9F', fontSize: 34, fontWeight: 700, letterSpacing: 1 }) },
-  { name: 'Suntory', src: createLogoDataUri({ label: 'SUNTORY', width: 300, color: '#1F4E96', fontSize: 36, fontWeight: 800, letterSpacing: 2 }) },
-  { name: 'THR Ring', src: createLogoDataUri({ label: 'THR RING', width: 320, color: '#12367F', fontSize: 34, fontWeight: 800, letterSpacing: 1 }) },
-  { name: 'Co-op', src: createLogoDataUri({ label: 'co-op', width: 240, color: '#00A7CE', fontSize: 42, fontWeight: 700, letterSpacing: 0 }) },
-  { name: 'Live Nation', src: createLogoDataUri({ label: 'LIVE NATION', width: 360, color: '#0B5FFF', fontSize: 34, fontWeight: 800, letterSpacing: 1 }) },
-  { name: 'GoPuff', src: createLogoDataUri({ label: 'goPuff', width: 260, color: '#13294B', fontSize: 38, fontWeight: 800, letterSpacing: 0 }) },
-  { name: 'Aldi', src: createLogoDataUri({ label: 'ALDI', width: 220, color: '#00539F', fontSize: 40, fontWeight: 900, letterSpacing: 1 }) },
-  { name: 'Riyadh Season', src: createLogoDataUri({ label: 'RIYADH SEASON', width: 420, color: '#2C2C7B', fontSize: 28, fontWeight: 800, letterSpacing: 1 }) },
-  { name: 'Nohrlund', src: createLogoDataUri({ label: 'NOHRLUND', width: 340, color: '#5B6268', fontSize: 32, fontWeight: 700, letterSpacing: 1 }) },
-  { name: '2K Games', src: createLogoDataUri({ label: '2K', width: 140, background: '#D71920', color: '#FFFFFF', fontSize: 52, fontWeight: 900, letterSpacing: 0, radius: 16 }) },
-  { name: 'GEA', src: createLogoDataUri({ label: 'GEA', width: 180, color: '#0066B3', fontSize: 42, fontWeight: 900, letterSpacing: 2 }) }
+  { name: 'Riyadh Season', src: '/brand-logos/riyadh-season.svg' },
+  { name: 'Nohrlund', src: '/brand-logos/nohrlund.png' },
+  { name: '2K Games', src: '/brand-logos/2k.png' },
+  { name: 'GEA', src: '/brand-logos/gea.svg', className: 'h-10 md:h-11' },
+  { name: 'Birds Eye', src: '/brand-logos/birds-eye.png' },
+  { name: 'Suntory', src: '/brand-logos/suntory.svg', className: 'h-9 md:h-10' }
 ];
 
 export const services = [
   {
     id: 'creator-360',
     title: 'Creator 360',
-    image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80',
     body: 'Capitalise on the power of authentic human connections. People are more likely to buy when they hear from the creators they already trust and follow. We deliver end-to-end management of social-first marketing using exclusive data from globally recognised creators \u2014 generating brand awareness, conversions and even advocacy.',
     detail: [
       'Capture attention in a loud space through full-funnel social strategies, powered by creators. Whatever your goal \u2014 from brand awareness to revenue growth \u2014 Nasu Group is the all-in-one social powerhouse to get you there. We launch campaigns with some of the world\u2019s most influential creators.',
@@ -254,7 +215,34 @@ export const blogPosts = [
     readTime: '5 mins read',
     title: 'Defining Finance Influencers: Who They Are & What They Create',
     excerpt: 'Who are finance influencers, and what content are they creating?',
-    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80',
+    publishedAt: 'January 12, 2026',
+    author: 'Nasu Strategy Team',
+    intro:
+      'Finance creators are no longer a niche footnote on social. They are translators, commentators, myth-busters, and sometimes the first place younger audiences go when they want to understand money without being talked down to.',
+    story: [
+      {
+        heading: 'The shift started with trust, not trends',
+        paragraphs: [
+          'For years, financial advice online was either overly technical or painfully generic. Then creators stepped into the gap. They filmed budget breakdowns at kitchen tables, explained investing with screen recordings, and turned intimidating money language into something human.',
+          'The most effective finance influencers did not begin by acting like institutions. They began by telling the truth about lived experience: first pay checks, debt anxiety, side hustles, tax confusion, and the slow process of building security.'
+        ]
+      },
+      {
+        heading: 'A finance creator is really a storyteller with receipts',
+        paragraphs: [
+          'What separates strong finance creators from surface-level commentators is specificity. They show the spreadsheet, the trade-off, the mistake, and the lesson. Audiences respond because they can see the stakes, not just the outcome.',
+          'That content might look like weekly market explainers, practical saving challenges, salary transparency, debt diaries, or honest reflections on risk. The common thread is usefulness wrapped in personal context.'
+        ]
+      },
+      {
+        heading: 'Why brands should pay attention',
+        paragraphs: [
+          'Finance creators influence more than app downloads. They shape behavior. When they recommend a product, audiences expect clarity on fees, safety, and actual value, which raises the bar for every partnership.',
+          'For brands, that means the opportunity is not to borrow credibility with flashy campaigns. It is to earn it by helping creators make genuinely educational, transparent content that respects the audience.'
+        ]
+      }
+    ]
   },
   {
     id: '2026-predictions',
@@ -262,7 +250,34 @@ export const blogPosts = [
     readTime: '5 mins read',
     title: '2026 Creator & Marketing Predictions',
     excerpt: 'Get predictions and insights to shape your marketing strategy.',
-    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80',
+    publishedAt: 'January 28, 2026',
+    author: 'Nasu Insights',
+    intro:
+      'Every new year brings loud predictions, but the most useful ones come from patterns already visible in how creators work, how platforms reward attention, and how audiences decide what feels worth their time.',
+    story: [
+      {
+        heading: 'Prediction one: brands will buy consistency before they buy reach',
+        paragraphs: [
+          'The era of one-off viral ambition is cooling. Marketing teams are under pressure to show how creator work compounds over time, which means repeat partnerships, series-based formats, and creators who can hold attention across months instead of moments.',
+          'This is not less creative. It is more disciplined. The strongest campaigns will feel like chapters, not stunts.'
+        ]
+      },
+      {
+        heading: 'Prediction two: audience quality will matter more than audience size',
+        paragraphs: [
+          'Teams are getting sharper about the difference between visible popularity and commercial influence. A creator with a smaller but highly responsive community is often a better strategic bet than a much larger account with soft engagement.',
+          'That will push more briefs toward niche expertise, stronger creative fit, and clearer measurement expectations from the start.'
+        ]
+      },
+      {
+        heading: 'Prediction three: long-form will quietly power short-form wins',
+        paragraphs: [
+          'Short-form is still the discovery engine, but long-form is where loyalty deepens. The creators who win in 2026 will increasingly treat short clips as trailers for richer worlds on YouTube, newsletters, podcasts, and community spaces.',
+          'Brands that understand this will stop briefing for a single asset and start building systems that let one insight travel across multiple formats.'
+        ]
+      }
+    ]
   },
   {
     id: 'tiktok-trends',
@@ -270,7 +285,34 @@ export const blogPosts = [
     readTime: '4 mins read',
     title: 'TikTok Trends That Will Shape The Year Ahead',
     excerpt: 'A breakdown of the formats and creators leading the algorithm.',
-    image: 'https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&q=80',
+    publishedAt: 'February 9, 2026',
+    author: 'Nasu Social Desk',
+    intro:
+      'TikTok trends rarely matter because they are trendy. They matter when they reveal how culture is moving: what people want to imitate, remix, confess, parody, or pass on to friends before the moment expires.',
+    story: [
+      {
+        heading: 'Trend cycles are getting shorter, but audience memory is getting stronger',
+        paragraphs: [
+          'Creators can no longer rely on copying a format three weeks late and hoping the algorithm will be generous. Audiences are quicker to spot imitation without perspective.',
+          'The creators still breaking through use trends as a framing device, not a script. They know the meme, but they also add a point of view, a niche angle, or a reveal that makes the content feel earned.'
+        ]
+      },
+      {
+        heading: 'Educational entertainment keeps outperforming empty spectacle',
+        paragraphs: [
+          'One of the clearest signals on the platform is the rise of useful content that still feels playful. Tutorials, explainers, reaction-led commentary, and day-in-the-life storytelling continue to spread because they satisfy curiosity and emotion at the same time.',
+          'That is why trend participation works best when the creator has something real to say, not just something recognizable to repeat.'
+        ]
+      },
+      {
+        heading: 'The smart play for brands is creative adjacency',
+        paragraphs: [
+          'Brands do not need to impersonate creators to join a trend well. They need to understand the rhythm of the format and collaborate with people who already know how their audience speaks.',
+          'Creative adjacency means showing up with the right tone, a clear role in the joke or insight, and enough restraint not to flatten the thing people liked in the first place.'
+        ]
+      }
+    ]
   },
   {
     id: 'protecting-creator-time',
@@ -278,7 +320,34 @@ export const blogPosts = [
     readTime: '4 mins read',
     title: 'Protecting Creator Time: The Value of Influencer Management',
     excerpt: 'The right team saves you time and transforms how you work.',
-    image: 'https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?w=1200&q=80',
+    publishedAt: 'February 21, 2026',
+    author: 'Nasu Talent Team',
+    intro:
+      'A creator’s most limited resource is not ideas. It is uninterrupted time. Once momentum is lost to inboxes, negotiation loops, scheduling friction, and admin sprawl, even brilliant talent starts operating in survival mode.',
+    story: [
+      {
+        heading: 'The hidden cost of doing everything yourself',
+        paragraphs: [
+          'Early in a creator career, handling every task personally can feel empowering. It keeps control close. But as opportunities stack up, self-management often turns into fragmented attention.',
+          'The problem is not just workload. It is context switching. Writing, filming, editing, reviewing contracts, chasing payments, and replying to five brand threads in one afternoon leaves very little room for creative depth.'
+        ]
+      },
+      {
+        heading: 'Management creates space, not dependency',
+        paragraphs: [
+          'Good management does not make a creator less involved. It makes them more intentional. The right team filters noise, protects boundaries, and builds a process that keeps the creator focused on the work only they can do.',
+          'That might mean shaping deal flow, structuring approvals, negotiating timelines, or stepping in before a rushed brief damages the channel. Each action buys back attention and confidence.'
+        ]
+      },
+      {
+        heading: 'Protected time leads to better creative outcomes',
+        paragraphs: [
+          'When creators are not permanently behind, the quality of output changes. They experiment more, say yes more selectively, and create with a clearer sense of direction.',
+          'Over time, that turns into stronger partnerships and a healthier career. Protecting creator time is not an operational nicety. It is a growth strategy.'
+        ]
+      }
+    ]
   },
   {
     id: 'creator-burnout',
@@ -286,7 +355,34 @@ export const blogPosts = [
     readTime: '4 mins read',
     title: 'Creator Burnout: Sustainable Growth Beyond Virality',
     excerpt: 'The pressure to stay relevant is a lot. This is how you manage it.',
-    image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&q=80',
+    publishedAt: 'March 4, 2026',
+    author: 'Nasu Creator Care',
+    intro:
+      'Burnout in the creator economy rarely arrives with a dramatic announcement. More often, it shows up as dullness: slower ideas, heavier posting days, and the creeping belief that rest is the same thing as falling behind.',
+    story: [
+      {
+        heading: 'Virality teaches the wrong lesson if you let it',
+        paragraphs: [
+          'A breakout moment can be energizing, but it can also distort expectations. Once a creator has one spike, every future post can start to feel like a test of whether they still matter.',
+          'That is where burnout begins. Not from effort alone, but from attaching self-worth to unstable metrics.'
+        ]
+      },
+      {
+        heading: 'Sustainable creators build rhythms, not just results',
+        paragraphs: [
+          'The people who last tend to design their output around repeatable systems. They know what kind of content gives them energy, what support they need, and when they are producing from conviction instead of panic.',
+          'This can look surprisingly simple: batching ideas, protecting offline time, defining non-negotiable boundaries, and refusing opportunities that pay well but erode the brand.'
+        ]
+      },
+      {
+        heading: 'Growth is stronger when it leaves room for a real life',
+        paragraphs: [
+          'Audiences connect with creators who feel present, not depleted. A sustainable pace is not a compromise on ambition. It is often what allows ambition to mature into something resilient.',
+          'The goal is not to post less at all costs. It is to build a career that still feels livable when the metrics dip, the platform changes, or life asks more of you.'
+        ]
+      }
+    ]
   },
   {
     id: 'foundations-creator-success',
@@ -294,7 +390,34 @@ export const blogPosts = [
     readTime: '5 mins read',
     title: 'Building Strong Foundations For Creator Success: Why You Need Talent Management',
     excerpt: 'If you\u2019re asking, "do I need a talent manager?", this is for you.',
-    image: 'https://images.unsplash.com/photo-1573497019418-b400bb3ab074?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1573497019418-b400bb3ab074?w=1200&q=80',
+    publishedAt: 'March 18, 2026',
+    author: 'Nasu Management',
+    intro:
+      'Most creator careers do not stall because the talent is missing. They stall because the foundations underneath the talent were never built to support growth once the opportunities become real.',
+    story: [
+      {
+        heading: 'Success becomes fragile without structure',
+        paragraphs: [
+          'A sudden run of brand interest can feel like proof that everything is working. But momentum without structure often leads to missed emails, inconsistent pricing, unclear boundaries, and content decisions made too quickly.',
+          'Talent management adds architecture to that growth. It creates repeatable systems for commercial work, creative planning, and long-term positioning.'
+        ]
+      },
+      {
+        heading: 'Managers see the career, not just the campaign',
+        paragraphs: [
+          'A strong manager is not only there to close deals. They help connect the dots between where a creator is now and what they are actually building over the next two or three years.',
+          'That perspective matters when choosing partnerships, shaping new formats, and deciding when to say no to something that looks attractive in the short term but weakens the bigger picture.'
+        ]
+      },
+      {
+        heading: 'The right support makes ambition easier to sustain',
+        paragraphs: [
+          'When creators know the operational side is cared for, they work with more confidence. They can think bigger because they are not constantly patching holes in the process.',
+          'Good management does not replace hustle. It gives hustle somewhere stable to land.'
+        ]
+      }
+    ]
   },
   {
     id: 'vr-influencers',
@@ -302,7 +425,34 @@ export const blogPosts = [
     readTime: '5 mins read',
     title: 'Virtual Reality Influencers: The Future Of Experiential Marketing',
     excerpt: 'The future of experiential marketing has arrived: VR influencers.',
-    image: 'https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?w=1200&q=80',
+    publishedAt: 'April 2, 2026',
+    author: 'Nasu Innovation Lab',
+    intro:
+      'Experiential marketing has always promised immersion. Virtual reality creators are finally making that promise feel practical by building worlds that audiences can explore, react to, and remember as more than a passive ad impression.',
+    story: [
+      {
+        heading: 'VR creators are changing what participation looks like',
+        paragraphs: [
+          'Traditional campaigns often ask audiences to watch, like, and move on. VR creators invite them into a space. Whether that is a product demo, branded challenge, virtual venue, or interactive story, the user becomes part of the experience instead of a spectator at the edge of it.',
+          'That shift changes how attention behaves. Time spent inside a well-designed environment carries a different emotional weight than a fast scroll-by.'
+        ]
+      },
+      {
+        heading: 'The real value is not novelty alone',
+        paragraphs: [
+          'If VR is used only because it feels futuristic, the work ages quickly. The strongest campaigns begin with a clearer question: what can someone understand, feel, or do here that would be weaker in another format?',
+          'Creators who answer that well are not just showing off a tool. They are designing memory.'
+        ]
+      },
+      {
+        heading: 'Brands need collaborators who understand immersion',
+        paragraphs: [
+          'Working in VR means briefing for movement, space, pacing, and interaction, not just visuals. The creator becomes part director, part host, part experience designer.',
+          'That is why partnerships in this space work best when brands let creators shape the journey instead of forcing conventional ad logic into a new environment.'
+        ]
+      }
+    ]
   },
   {
     id: 'personal-branding',
@@ -310,7 +460,34 @@ export const blogPosts = [
     readTime: '6 mins read',
     title: 'Personal Branding 101: Standing Out In A Crowded Feed',
     excerpt: 'How to build a personal brand that customers and creators recognise.',
-    image: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?w=1200&q=80',
+    publishedAt: 'April 14, 2026',
+    author: 'Nasu Brand Studio',
+    intro:
+      'A personal brand is not a logo, a color palette, or a perfectly rehearsed elevator pitch. It is the pattern people remember after repeated contact with your work, your voice, and the way you make them feel.',
+    story: [
+      {
+        heading: 'Recognition starts with clarity',
+        paragraphs: [
+          'In crowded feeds, vague identity disappears quickly. The creators and founders who stand out tend to be understood in a sentence: what they care about, who they speak to, and why their perspective is distinct.',
+          'That clarity gives audiences a reason to return. It also makes creative decisions easier because not every trend or opportunity belongs to your brand.'
+        ]
+      },
+      {
+        heading: 'Consistency should feel coherent, not repetitive',
+        paragraphs: [
+          'People often confuse consistency with sameness. In practice, strong personal brands evolve all the time. What stays stable is the underlying point of view.',
+          'You can experiment with new formats, topics, and collaborations without confusing your audience if the core voice remains recognizable.'
+        ]
+      },
+      {
+        heading: 'The strongest brands give people something to believe in',
+        paragraphs: [
+          'A memorable personal brand makes an implicit promise. Maybe it is honesty, humor, ambition, depth, or calm expertise. Whatever it is, the audience should be able to feel it repeatedly.',
+          'That is what turns content into identity, and identity into long-term value.'
+        ]
+      }
+    ]
   },
   {
     id: 'gen-zalpha',
@@ -318,7 +495,34 @@ export const blogPosts = [
     readTime: '4 mins read',
     title: 'Marketing To Gen Zalpha: What Brands Need To Know',
     excerpt: 'Meet the next generation reshaping content and commerce.',
-    image: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=1200&q=80',
+    publishedAt: 'April 26, 2026',
+    author: 'Nasu Youth Culture Team',
+    intro:
+      'Gen Zalpha is often described as difficult to reach, but that is only true if a brand expects attention without earning relevance. This audience grew up inside content systems that train instinctive filtering.',
+    story: [
+      {
+        heading: 'They are not anti-brand, they are anti-performance',
+        paragraphs: [
+          'Younger audiences do not reject marketing because it is marketing. They reject signals that feel scripted, patronizing, or culturally delayed.',
+          'When a campaign lands, it is usually because the brand understood the language of the space without trying to wear it like a costume.'
+        ]
+      },
+      {
+        heading: 'Participation beats broadcasting',
+        paragraphs: [
+          'This generation expects interaction, remixability, and a reason to care beyond the sales message. The best creator-led work gives them a role, whether that is responding, co-creating, sharing identity markers, or using the product in a way that feels socially meaningful.',
+          'That is why community-native creators matter so much here. They know how to invite people in instead of just speaking at them.'
+        ]
+      },
+      {
+        heading: 'Relevance comes from cultural listening',
+        paragraphs: [
+          'Brands often move too slowly to spot how quickly jokes, references, and anxieties evolve. Staying relevant with Gen Zalpha requires active listening, not one annual strategy deck.',
+          'The brands that win are the ones willing to learn in public, adapt quickly, and collaborate with creators whose instincts are already trusted.'
+        ]
+      }
+    ]
   },
   {
     id: 'community-engagement',
@@ -326,7 +530,34 @@ export const blogPosts = [
     readTime: '5 mins read',
     title: 'Beyond Followers: Building Real Community Around Your Brand',
     excerpt: 'Why community wins where reach falls short.',
-    image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80',
+    publishedAt: 'May 3, 2026',
+    author: 'Nasu Community Team',
+    intro:
+      'A large audience can create the appearance of momentum. Community creates the substance of it. The difference matters because reach can be rented, while belonging has to be built.',
+    story: [
+      {
+        heading: 'Community begins where performance metrics stop',
+        paragraphs: [
+          'Follower counts, views, and impressions are useful signals, but they do not automatically tell you whether people care enough to return, respond, or advocate.',
+          'Community shows up in the slower indicators: repeated participation, inside jokes, thoughtful replies, user-generated rituals, and people recommending you without being prompted.'
+        ]
+      },
+      {
+        heading: 'Brands earn loyalty by behaving like hosts',
+        paragraphs: [
+          'The best community builders understand that an audience is not an asset to mine. It is a space to maintain. That means listening carefully, rewarding contribution, and creating interactions that feel mutual.',
+          'Even small gestures can shift the tone: responding well, spotlighting members, designing experiences for conversation, and making people feel seen beyond their wallet.'
+        ]
+      },
+      {
+        heading: 'Creators are often the bridge to real belonging',
+        paragraphs: [
+          'Creators know how to make large digital spaces feel personal. Their communities already run on familiarity, repetition, and trust, which is why they are so effective when a brand genuinely wants to build relationships instead of temporary noise.',
+          'If the goal is durable attention, community is not the soft metric. It is the moat.'
+        ]
+      }
+    ]
   },
   {
     id: 'youtube-shorts',
@@ -334,7 +565,34 @@ export const blogPosts = [
     readTime: '3 mins read',
     title: 'YouTube Shorts Strategy: From Snackable To Subscribable',
     excerpt: 'Tactics to convert short-form viewers into long-form subs.',
-    image: 'https://images.unsplash.com/photo-1611605698335-8b1569810432?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1611605698335-8b1569810432?w=1200&q=80',
+    publishedAt: 'May 7, 2026',
+    author: 'Nasu Video Strategy',
+    intro:
+      'YouTube Shorts are excellent at introducing a creator to new people. The real challenge is what happens next: can that quick hit of attention become a relationship strong enough to earn a subscription and, eventually, long-form watch time?',
+    story: [
+      {
+        heading: 'Shorts work best when they point somewhere',
+        paragraphs: [
+          'A good Short can entertain in isolation, but a strategic Short also hints at a bigger world. It sparks enough curiosity that the viewer wants the fuller explanation, the longer story, or the next episode.',
+          'That means the format should be designed as an entry point, not treated like a disconnected content side quest.'
+        ]
+      },
+      {
+        heading: 'Conversion depends on continuity',
+        paragraphs: [
+          'Channels often struggle when their Shorts personality feels unrelated to their long-form identity. Viewers arrive expecting one thing and find another.',
+          'The strongest creators keep a consistent voice across formats. A Short may be faster and sharper, but it should still feel like a natural door into the main channel.'
+        ]
+      },
+      {
+        heading: 'Subscription is earned through payoff',
+        paragraphs: [
+          'People subscribe when they believe more good things are coming. Shorts can make that promise, but long-form content has to fulfill it.',
+          'When the handoff is clear and the value compounds, snackable content becomes subscribable growth instead of disposable reach.'
+        ]
+      }
+    ]
   },
   {
     id: 'personal-brand-creators',
@@ -342,9 +600,38 @@ export const blogPosts = [
     readTime: '4 mins read',
     title: 'Why Every Creator Needs A Personal Brand Playbook',
     excerpt: 'A clear playbook is what separates hobbyists from full-time creators.',
-    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80'
+    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200&q=80',
+    publishedAt: 'May 10, 2026',
+    author: 'Nasu Growth Team',
+    intro:
+      'Creators often build their personal brand accidentally at first. A playbook is the moment that brand becomes deliberate: documented, directional, and useful when decisions get noisy.',
+    story: [
+      {
+        heading: 'A playbook turns instinct into repeatable strategy',
+        paragraphs: [
+          'Most established creators already have patterns that work. They know which stories resonate, which visuals feel on-brand, and which opportunities tend to pay off. The issue is that this knowledge often lives in memory rather than in a usable system.',
+          'A playbook captures those instincts so content, partnerships, and future collaborators all move in the same direction.'
+        ]
+      },
+      {
+        heading: 'It helps creators make faster, cleaner decisions',
+        paragraphs: [
+          'When a brief arrives, a playbook gives immediate criteria. Does this fit the audience? Does it match the creator’s tone? Does it support the bigger career direction?',
+          'That clarity reduces hesitation and protects against saying yes to deals that create short-term revenue but long-term confusion.'
+        ]
+      },
+      {
+        heading: 'The goal is not rigidity, it is alignment',
+        paragraphs: [
+          'A strong playbook should leave room for surprise and evolution. It is there to keep the foundation intact while the creative expression grows.',
+          'In that sense, a personal brand playbook is less about control and more about confidence. It helps creators scale without becoming generic.'
+        ]
+      }
+    ]
   }
 ];
+
+export const getBlogPostById = (id) => blogPosts.find((post) => post.id === id);
 
 export const blogCategories = [
   'All',
@@ -399,7 +686,7 @@ export const offerings = [
       'We make it happen through dedicated support for every creator on our roster. That includes day-to-day management, access to brands, content strategy, financial advice, mental health support, and strategic career progression. Plus, the doors to our free London-based studio are always open to you.',
       'We also relieve the admin pressures that have you backed into a corner. You\u2019re free to create content. We\u2019ll keep shit running in the background.'
     ],
-    cta: { label: 'View Our Talent', href: '#' }
+    cta: { label: 'View Our Talent', href: '/contact' }
   },
   {
     title: 'Connecting brands with social-first creators',
@@ -455,7 +742,7 @@ export const whatWeDo = [
       'From personalised management to brand partnerships, content strategy and career development, you get a driven, agile team supporting your growth. We\u2019ve helped our creators get life-changing gigs with brands like Disney, ASOS, Sony, Paramount, L\u2019Oreal and more.',
       'We know all about the struggles on the way to the top, too. So we offer mental health and financial support, and operate an \u201calways-open\u201d door policy.'
     ],
-    cta: { label: 'View our talent', href: '#' }
+    cta: { label: 'View our talent', href: '/contact' }
   },
   {
     title: 'Giving brands the tools to amplify it all',

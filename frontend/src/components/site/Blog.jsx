@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { blogPosts } from '../../data/mock';
 
 const Blog = () => {
@@ -20,14 +21,14 @@ const Blog = () => {
               from Nasu Group
             </h2>
           </div>
-          <a href="/blog" className="btn-base btn-outline-dark self-start md:self-end">
+          <Link to="/blog" className="btn-base btn-outline-dark self-start md:self-end">
             To the blog <ArrowUpRight className="h-4 w-4" />
-          </a>
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {blogPosts.slice(0, 3).map((p) => (
-            <div key={p.id} className="work-card group block cursor-default">
+            <Link key={p.id} to={`/blog/${p.id}`} className="work-card group block">
               <div className="relative rounded-3xl overflow-hidden aspect-[4/3] bg-[#12367F]/10">
                 <img src={p.image} alt={p.title} loading="lazy" className="work-img absolute inset-0 w-full h-full object-cover" />
                 <span className="absolute top-4 left-4 text-xs uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 text-[#12367F] font-medium">
@@ -39,7 +40,7 @@ const Blog = () => {
                 <p className="mt-2 font-display uppercase text-[#12367F] text-2xl md:text-3xl leading-none">{p.title}</p>
                 <p className="mt-3 text-[#12367F]/75 text-sm leading-relaxed">{p.excerpt}</p>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

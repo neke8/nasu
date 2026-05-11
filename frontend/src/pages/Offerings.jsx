@@ -44,9 +44,9 @@ const OfferingsHero = () => (
         <div className="lg:col-span-5 space-y-6 text-white/85 text-base md:text-lg leading-relaxed lg:pb-6">
           <p>
             Your ticket to more eyeballs, action and growth. We connect creators and{' '}
-            <a href="#" className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF] hover:text-[#2EF5FF]">
+            <span className="underline decoration-2 underline-offset-4 decoration-[#2EF5FF]">
               micro-creators
-            </a>{' '}
+            </span>{' '}
             with life-changing brands to help you roll out impactful social-first strategies and
             build a future you&apos;re obsessed with.
           </p>

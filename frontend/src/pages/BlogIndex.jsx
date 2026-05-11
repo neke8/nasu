@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowUpRight, Clock } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import Navbar from '../components/site/Navbar';
 import FooterCTA from '../components/site/FooterCTA';
 import Footer from '../components/site/Footer';
@@ -59,8 +60,9 @@ const Filters = ({ active, onChange }) => (
 );
 
 const BlogCard = ({ post }) => (
-  <div
-    className="work-card group relative block rounded-3xl overflow-hidden bg-[#0f1410] cursor-default"
+  <Link
+    to={`/blog/${post.id}`}
+    className="work-card group relative block rounded-3xl overflow-hidden bg-[#0f1410]"
     style={{ aspectRatio: '4 / 5' }}
   >
     <img
@@ -97,7 +99,7 @@ const BlogCard = ({ post }) => (
     >
       <ArrowUpRight className="h-5 w-5 md:h-6 md:w-6" />
     </div>
-  </div>
+  </Link>
 );
 
 const Blog = () => {

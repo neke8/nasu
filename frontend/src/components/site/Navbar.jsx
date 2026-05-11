@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { navData } from '../../data/mock';
 import Logo from './Logo';
 
@@ -22,9 +23,9 @@ const Navbar = () => {
       }`}
     >
       <div className="container-x flex items-center justify-between px-6 py-4 md:py-5">
-        <a href="#top" className="flex items-center group">
+        <Link to="/" className="flex items-center group">
           <Logo size={32} />
-        </a>
+        </Link>
 
         {/* Desktop nav */}
         <nav className="hidden lg:flex items-center gap-1">
