@@ -23,11 +23,10 @@ export const navData = {
 };
 
 export const heroImages = [
-  'https://images.unsplash.com/photo-1543269865-0a740d43b90c?w=900&q=80',
-  'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=900&q=80',
-  'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=900&q=80',
-  'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&q=80',
-  'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=80'
+  '/hero-images/hero-1.png',
+  '/hero-images/hero-2.png',
+  '/hero-images/hero-3.png',
+  '/hero-images/hero-4.png'
 ];
 
 export const brandLogos = [
