@@ -18,7 +18,7 @@ const ServicesHero = () => (
             className="font-display uppercase text-balance"
             style={{ fontSize: 'clamp(3rem, 8.5vw, 9rem)', lineHeight: 0.88 }}
           >
-            <span className="text-white">UK-Based</span>
+            <span className="text-white">Both UK and USA</span>
             <br />
             <span className="text-white">Social-First</span>
             <br />
@@ -32,9 +32,9 @@ const ServicesHero = () => (
         <div className="lg:col-span-5 space-y-5 text-white/85 text-base md:text-lg leading-relaxed lg:pb-6">
           <p>
             From managing talent and crafting game-changing creator strategies to producing
-            scroll-stopping content, we offer end-to-end influencer marketing services UK brands
-            trust. Whether you&apos;re based in the capital or scaling nationally, our influencer
-            marketing services London team delivers it all under one roof.
+            scroll-stopping content, we offer end-to-end influencer marketing services Both UK and
+            USA brands trust. Whether you&apos;re based in the capital or scaling nationally, our
+            influencer marketing services London team delivers it all under one roof.
           </p>
           <p>
             That expertise extends beyond managed talent. Through{' '}

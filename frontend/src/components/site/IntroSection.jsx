@@ -38,7 +38,7 @@ const IntroSection = () => {
           <p>
             Everything we do is designed with social at the core. The result? Audiences that
             engage, resonate, and stick around for the long haul. Just one of the many reasons
-            we’re considered a standout influencer marketing agency in the UK.
+            we’re considered a standout influencer marketing agency in Both UK and USA.
           </p>
           <div className="pt-4 flex flex-wrap gap-3">
             <a href="/services" className="btn-base btn-primary">

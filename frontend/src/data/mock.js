@@ -25,8 +25,8 @@ export const navData = {
 export const heroImages = [
   '/hero-images/hero-1.png',
   '/hero-images/hero-2.png',
-  '/hero-images/hero-3.png',
-  '/hero-images/hero-4.png'
+  '/hero-images/hero-4.png',
+  '/hero-images/hero-3.png'
 ];
 
 export const brandLogos = [
@@ -137,7 +137,7 @@ export const work = [
     title: 'Nohrlund x Live Nation',
     subtitle: 'Nohrlund x Live Nation: Amplifying Festival Fun with Organic Cocktails',
     image: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1400&q=80',
-    description: 'We partnered with organic cocktail brand Nohrlund to create a dynamic campaign that highlighted the brand at key UK festivals \u2014 Download and Isle of Wight. The aim was to amplify brand awareness while engaging festival-goers through authentic, creator-driven content.',
+    description: 'We partnered with organic cocktail brand Nohrlund to create a dynamic campaign that highlighted the brand at key Both UK and USA festivals \u2014 Download and Isle of Wight. The aim was to amplify brand awareness while engaging festival-goers through authentic, creator-driven content.',
     metrics: [
       { value: '4.7M', label: 'Views' },
       { value: '21.5K', label: 'Engagements' },
@@ -724,12 +724,12 @@ export const stats = [
 
 export const awards = [
   { name: 'Campaign \u2014 Best Places to Work 2025', tag: 'Campaign' },
-  { name: 'Culture 100 \u2014 UK\u2019s Greatest Companies to Work For', tag: 'Culture 100' },
+  { name: 'Culture 100 \u2014 Both UK and USA\u2019s Greatest Companies to Work For', tag: 'Culture 100' },
   { name: 'Campaign \u2014 Best Places to Work 2025', tag: 'Campaign' },
-  { name: 'Culture 100 \u2014 UK\u2019s Greatest Companies to Work For', tag: 'Culture 100' },
+  { name: 'Culture 100 \u2014 Both UK and USA\u2019s Greatest Companies to Work For', tag: 'Culture 100' },
   { name: 'The Drum \u2014 Agency of the Year 2024', tag: 'The Drum' },
   { name: 'Campaign \u2014 Best Places to Work 2025', tag: 'Campaign' },
-  { name: 'Culture 100 \u2014 UK\u2019s Greatest Companies to Work For', tag: 'Culture 100' }
+  { name: 'Culture 100 \u2014 Both UK and USA\u2019s Greatest Companies to Work For', tag: 'Culture 100' }
 ];
 
 export const whatWeDo = [

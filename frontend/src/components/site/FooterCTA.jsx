@@ -21,8 +21,9 @@ const FooterCTA = () => {
         </h2>
         <p className="mt-6 max-w-2xl text-white/80 text-base md:text-lg leading-relaxed">
           From managing talent and crafting game-changing creator strategies to producing
-          scroll-stopping content, we offer end-to-end influencer marketing services UK brands
-          trust. Book a free strategy session to unlock the full potential of your next campaign.
+          scroll-stopping content, we offer end-to-end influencer marketing services Both UK and
+          USA brands trust. Book a free strategy session to unlock the full potential of your next
+          campaign.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="/contact" className="btn-base btn-accent">

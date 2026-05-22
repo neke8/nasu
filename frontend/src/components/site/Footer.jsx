@@ -29,12 +29,17 @@ const Footer = () => {
             </div>
             <p className="mt-6 max-w-md text-[#12367F]/75">
               From managing talent and crafting game-changing creator strategies to producing
-              scroll-stopping content, we offer end-to-end influencer marketing services UK brands
-              trust.
+              scroll-stopping content, we offer end-to-end influencer marketing services Both UK
+              and USA brands trust.
             </p>
-            <p className="mt-4 max-w-md text-[#12367F]/75">
-              128 City Road, London, United Kingdom, EC1V 2NX
-            </p>
+            <div className="mt-4 max-w-md text-[#12367F]/75 space-y-1">
+              <p>128 City Road, London, United Kingdom, EC1V 2NX</p>
+              <p>
+                1309 Coffeen Avenue STE 19305
+                <br />
+                Sheridan, Wyoming 82801
+              </p>
+            </div>
             <a href="/contact" className="btn-base btn-primary mt-6">
               Book a free strategy session
             </a>

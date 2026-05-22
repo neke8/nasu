@@ -91,9 +91,9 @@ const LifeAtConnect = () => (
             creativity. Free to design their future and earn a living from their passion.
           </p>
           <p>
-            And, by sticking to what we&apos;re good at, we&apos;ve become the UK&apos;s
-            fastest-growing social-first agency, taking brands and talent to the top with us. Come
-            along to create a future you&apos;re obsessed with.
+            And, by sticking to what we&apos;re good at, we&apos;ve become one of the
+            fastest-growing social-first agencies across Both UK and USA, taking brands and talent
+            to the top with us. Come along to create a future you&apos;re obsessed with.
           </p>
           <div className="pt-4">
             <a href="/contact" className="btn-base btn-accent">
