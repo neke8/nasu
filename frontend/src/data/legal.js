@@ -94,6 +94,13 @@ export const privacyPolicy = {
       ]
     },
     {
+      id: 'governing-law',
+      title: 'Governing Law',
+      body: [
+        'This Privacy Policy is governed by and construed in accordance with the laws of Hong Kong. Any disputes arising out of or relating to this Privacy Policy are subject to the exclusive jurisdiction of the courts of Hong Kong.'
+      ]
+    },
+    {
       id: 'contact',
       title: 'Contact Us',
       body: [
@@ -272,7 +279,7 @@ export const termsOfService = {
       id: 'governing-law',
       title: 'Governing Law',
       body: [
-        'These Terms are governed by and construed in accordance with the laws of England and Wales. Any disputes arising shall be subject to the exclusive jurisdiction of the courts of England and Wales.'
+        'These Terms are governed by and construed in accordance with the laws of Hong Kong. Any disputes arising out of or relating to these Terms are subject to the exclusive jurisdiction of the courts of Hong Kong.'
       ]
     },
     {
